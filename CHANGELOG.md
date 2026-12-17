@@ -4,6 +4,33 @@ Semua catatan revisi, perbaikan, dan pemeliharaan website dicatat secara ringkas
 
 ---
 
+### [2026-12-17] - Dwibahasa Indonesia–Inggris (ID / EN) untuk Seluruh Halaman
+
+#### Ditambahkan
+- **`js/i18n.js`** (baru): mesin dwibahasa berbasis kamus *runtime* dengan **989 entri** (`window.FSTI_I18N_DICT` tertanam) + 10 pola teks dinamis (jumlah/alumni/dosen/karya/tahun). API publik: `FSTI_I18N.t(str, vars)`, `apply(root)`, `setLang(lang)`, `getLang()`, `on(fn)`. Menerjemahkan node teks **dan** atribut `alt`, `title`, `aria-label`, `placeholder`, `data-modal-caption`, `data-modal-desc`, `content` (meta/OG/Twitter), `<title>`, serta memulihkan teks Indonesia asli saat kembali ke `id` (round-trip). `MutationObserver` menjaga teks yang dirender ulang JavaScript (modal dosen/alumni, tabel agregat, filter) tetap mengikuti bahasa aktif.
+- **Sakelar bahasa `#lang-toggle`** (pil **ID / EN**) di header seluruh **13 halaman** (`index.html`, `tentang.html`, `pmb.html`, `direktori-dosen.html`, `alumni.html`, `kerjasama.html`, `prestasi.html`, `penelitian.html`, `pengabdian.html`, `pusat-unduhan.html`, `prodi/teknik-informatika.html`, `prodi/sistem-teknologi-informasi.html`, `prodi/bisnis-digital.html`), dipasang sebelum tombol menu (`#menu-btn`). Gaya `.lang-toggle-wrap` / `#lang-toggle` / `.lang-opt` ditambahkan ke `css/style.css`.
+- **`<script src="js/i18n.js">`** dimuat di seluruh halaman (setelah `js/asset-guard.js`) dan **didaftarkan ke `CORE_ASSETS`** Service Worker agar tetap berfungsi saat offline (PWA).
+- **`e2e/scenario-5-i18n.js`** (13 kasus uji baru): ketersediaan API & kamus, kelengkapan 13 halaman (skrip + sakelar), default Indonesia, pengalihan EN (nav/judul/atribut/skip-link/mobile menu), pulih ke ID, `?lang=en` + persistensi `localStorage` lintas halaman, precache Service Worker, cakupan kamus, `t()` + `MutationObserver`, dan *fallback* literal saat `FSTI_I18N` tidak ada. Didaftarkan ke `e2e/runner.js` (kini **5 skenario, 65 kasus**).
+
+#### Diubah
+- **`js/karya-agregat.js`**: label dinamis (dropdown dosen, penghitung entri, `aria-label`/`title` tombol salin & tautan, kepala kolom tahun, teks sitasi "Terindeks") memakai `FSTI_I18N.t` (dengan *fallback* literal bila mesin tidak tersedia); kalimat penghitung memakai templat `{n}`/`{m}`/`{label}`/`{dosen}` sehingga tata bahasa Inggris benar; render diulang otomatis saat bahasa diganti (`FSTI_I18N.on`). Titik ganda setelah gelar dosen (mis. `M.Cs.`) dirapikan.
+- **`js/util-tabel.js`**: *toast* salin ("Tersalin ke clipboard" / "Gagal menyalin teks") kini mengikuti bahasa aktif via `FSTI_I18N.t`, tetap *fallback* ke teks Indonesia.
+- **`js/script.js`**: label kategori modal foto (Fasilitas, Kegiatan, Prestasi, Dosen, Dekan, Alumni, Program Studi, Organisasi, Dokumentasi) dan fallback `Dokumentasi FSTI UWG` diterjemahkan melalui kamus (dipetakan otomatis oleh mesin i18n).
+- **`alumni.html`**: teks dinamis kartu & modal ("Menampilkan {n} alumni", "Lulus {y}", "Lulusan {y}", "Lihat testimoni lengkap", label biodata Nama Lengkap/Instansi/Tahun Masuk/Tahun Lulus, testimoni lengkap) diterjemahkan; daftar dirender ulang saat bahasa diganti.
+- **`direktori-dosen.html`**: penghitung dosen ("Menampilkan {n} dari {m} dosen"), penghitung karya ("{n} dari {m} karya · diurutkan tahun terbaru …"), badge "Tahun: {y}", deskripsi modal dinamis (`<jabatan> (<jabfung>) • S1 <prodi> | Keahlian: <expertise>`), serta daftar ulang saat bahasa diganti.
+- **`kerjasama.html` / `prestasi.html`**: kalimat penghitung ("Menampilkan {n} mitra." / "Menampilkan {n} prestasi.") dan teks kosong diterjemahkan; grid dirender ulang saat bahasa diganti.
+- **`service-worker.js`**: cache `fsti-uwg-cache-v2026.31` → **`fsti-uwg-cache-v2026.32`**; `CORE_ASSETS` +`./js/i18n.js` (34 aset).
+- **`e2e/scenario-4-offline-assetguard.js`**: mock cache diselaraskan ke `fsti-uwg-cache-v2026.32`.
+- **`README.md`**: badge versi → **2026.32**, badge E2E → **65/65 PASS**, bullet fitur dwibahasa, pohon berkas (`js/i18n.js`, `e2e/scenario-1..5-*.js`), ringkasan skenario ke-5.
+- **`referensi-data/README.md` & `referensi-data/11-struktur-website.md`**: versi acuan → 2026.32.
+- **`e2e/`**: `node e2e/runner.js` dijalankan ulang → **65/65 PASS** (0 FAIL, 0 WARN); `LAPORAN-E2E-QA-FSTI-UWG.md`, `laporan-e2e-result.json`, `metrik-kelulusan.csv`, `BAB3-RINGKASAN-METRIK.md` diperbarui.
+
+#### Catatan
+- Bahasa default tetap **Indonesia**; pilihan bahasa disimpan di `localStorage` (`fsti-lang`) dan dapat dipaksa lewat query `?lang=en` / `?lang=id`.
+- Nama diri & istilah produk **tidak diterjemahkan**: nama dosen/alumni beserta gelar, NIDN/NDP/NUPTK, nomor SK, nama program studi (Teknik Informatika, Sistem dan Teknologi Informasi, Bisnis Digital), nama mitra/instansi, judul karya ilmiah, gelombang PMB, dan angka rupiah.
+
+---
+
 ### [2026-12-17] - Perbarui Foto Kaprodi SiTI & Build Ulang Tailwind CSS
 
 #### Diubah

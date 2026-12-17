@@ -1,5 +1,8 @@
 window.FSTIScriptLoaded = true;
 document.addEventListener('DOMContentLoaded', () => {
+    // Dwibahasa (ID/EN): helper terjemahan + fallback aman bila mesin i18n tidak ada
+    const I18N = window.FSTI_I18N || null;
+    const T = (str) => (I18N && typeof I18N.t === 'function') ? I18N.t(str) : str;
     // ✅ PWA SERVICE WORKER REGISTRATION (Offline Cache API):
     if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {
@@ -559,14 +562,14 @@ document.addEventListener('DOMContentLoaded', () => {
                 'organisasi': 'Organisasi'
             };
             const g = (group || '').toLowerCase();
-            return shortMap[g] || 'Dokumentasi';
+            return T(shortMap[g] || 'Dokumentasi');
         };
 
         // Helper update konten modal
         const updateModalContent = (imgElement) => {
             const fullSrc = imgElement.getAttribute('data-modal-image') || imgElement.src;
-            const caption = imgElement.getAttribute('data-modal-caption') || imgElement.alt || 'Dokumentasi FSTI UWG';
-            const desc = imgElement.getAttribute('data-modal-desc') || '';
+            const caption = T(imgElement.getAttribute('data-modal-caption') || imgElement.alt || 'Dokumentasi FSTI UWG');
+            const desc = T(imgElement.getAttribute('data-modal-desc') || '');
             const group = imgElement.getAttribute('data-group') || 'lainnya';
             const explicitSection = imgElement.getAttribute('data-section') || '';
 
@@ -609,6 +612,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
             if (modalCaption) modalCaption.textContent = caption;
             if (modalCategory) modalCategory.textContent = getGroupLabel(group, imgElement);
+            if (modalImage) modalImage.alt = caption;
             
             if (modalDesc) {
                 // Gunakan deskripsi asli tanpa tambahan "Lokasi" (badge sudah menampilkan konteks)

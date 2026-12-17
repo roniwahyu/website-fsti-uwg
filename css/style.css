@@ -839,3 +839,71 @@ img[data-modal="true"]:active {
     border-color: #4ADE80 !important;
     color: #15803D !important;
 }
+
+/* ==========================================================================
+   DWIBAHASA (ID/EN) — Sakelar bahasa di header
+   ========================================================================== */
+#lang-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0;
+    padding: 3px;
+    border-radius: 9999px;
+    border: 2px solid #E9DDF5;
+    background-color: #FFF9F2;
+    font-family: inherit;
+    line-height: 1;
+    cursor: pointer;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    flex-shrink: 0;
+}
+
+#lang-toggle:hover {
+    border-color: #F18602;
+}
+
+#lang-toggle:focus-visible {
+    outline: 2px solid #F18602;
+    outline-offset: 2px;
+}
+
+#lang-toggle .lang-opt {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 34px;
+    height: 28px;
+    padding: 0 8px;
+    border-radius: 9999px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    color: #5B2A7E;
+    background: transparent;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#lang-toggle .lang-opt.is-active {
+    background-color: #5B2A7E;
+    color: #FFFFFF;
+}
+
+#lang-toggle .lang-opt[data-lang-opt="en"].is-active {
+    background-color: #F18602;
+    color: #FFFFFF;
+}
+
+.lang-toggle-wrap {
+    display: flex;
+    align-items: center;
+    margin-right: 8px;
+}
+
+@media (max-width: 380px) {
+    #lang-toggle .lang-opt {
+        min-width: 30px;
+        height: 26px;
+        padding: 0 6px;
+        font-size: 11px;
+    }
+}

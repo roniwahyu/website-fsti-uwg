@@ -36,6 +36,7 @@
     </div>
 </div>
 <script src="js/asset-guard.js"></script>
+<script src="js/i18n.js"></script>
 
     <!-- Header / Navigation -->
     <header class="fixed top-0 left-0 w-full z-50 bg-white border-b border-gray-100 border-t-4 border-t-[#F18602]">
@@ -105,9 +106,15 @@
                 <a href="pmb.html" class="py-5 hover:text-[#F18602] transition-colors">PMB</a>
             </div>
 
-            <button id="menu-btn" type="button" class="lg:hidden text-fsti-purple p-2 rounded-xl hover:bg-[#FFF9F2] hover:text-[#F18602] active:scale-[0.92] transition-all duration-200" aria-label="Buka menu" aria-expanded="false" aria-controls="mobile-menu">
-                <i data-lucide="menu" class="w-8 h-8"></i>
-            </button>
+            <div class="flex items-center gap-1.5 sm:gap-2">
+                <div id="lang-toggle" role="group" aria-label="Pilih bahasa">
+                    <button type="button" class="lang-opt is-active" data-lang-opt="id" aria-pressed="true" aria-label="Bahasa Indonesia" title="Bahasa Indonesia">ID</button>
+                    <button type="button" class="lang-opt" data-lang-opt="en" aria-pressed="false" aria-label="English" title="English">EN</button>
+                </div>
+                <button id="menu-btn" type="button" class="lg:hidden text-fsti-purple p-2 rounded-xl hover:bg-[#FFF9F2] hover:text-[#F18602] active:scale-[0.92] transition-all duration-200" aria-label="Buka menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <i data-lucide="menu" class="w-8 h-8"></i>
+                </button>
+            </div>
         </nav>
 
         <!-- Mobile Menu -->
@@ -380,6 +387,14 @@
             return String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
         }
 
+        var T = function (str, vars) {
+            if (window.FSTI_I18N) return window.FSTI_I18N.t(str, vars);
+            if (!vars) return str;
+            return String(str).replace(/\{(\w+)\}/g, function (m, k) {
+                return Object.prototype.hasOwnProperty.call(vars, k) ? String(vars[k]) : m;
+            });
+        };
+
         function prodiBadgeClass() {
             return 'bg-purple-50 text-[#5B2A7E] border-purple-200';
         }
@@ -412,10 +427,17 @@
             const size = sizeClass || 'w-20 h-20';
             if (d.foto) {
                 const fullFoto = d.foto; // PERBAIKAN: Gunakan d.foto asli karena file -full.webp tidak ada di folder assets
-                const title = (d.jabatan && d.jabatan.toLowerCase() !== 'dosen') ? d.jabatan : (d.role || 'Dosen');
-                const jabfungText = d.jabfung ? ` (${d.jabfung})` : '';
-                const expertiseText = d.expertise ? ` | Keahlian: ${d.expertise}` : '';
-                const desc = `${title}${jabfungText} • S1 ${d.prodiLabel}${expertiseText}`;
+                const title = T((d.jabatan && d.jabatan.toLowerCase() !== 'dosen') ? d.jabatan : (d.role || 'Dosen'));
+                const jabfungMap = {
+                    'Lektor': 'Lektor, Assistant Professor',
+                    'Lektor Kepala': 'Lektor Kepala, Associate Professor',
+                    'Asisten Ahli': 'Asisten Ahli, Assistant Lecturer',
+                    'Guru Besar': 'Guru Besar, Professor',
+                    'Tenaga Pengajar': 'Tenaga Pengajar, Teaching Staff'
+                };
+                const jabfungText = (d.jabfung && d.jabfung !== '-') ? ` (${T(jabfungMap[d.jabfung] || d.jabfung)})` : '';
+                const expertiseText = d.expertise ? ` | ${T('Keahlian:')} ${T(d.expertise)}` : '';
+                const desc = `${title}${jabfungText} • S1 ${T(d.prodiLabel)}${expertiseText}`;
                 return `<img src="${esc(d.foto)}" alt="${esc(d.name)}" data-modal="true" data-modal-image="${fullFoto}" data-modal-caption="${esc(d.name)}" data-modal-desc="${desc}" data-group="dosen" class="${size} flex-shrink-0 rounded-[20px] border border-gray-200 ring-2 ring-[#F18602]/20 object-cover cursor-pointer hover:opacity-90 transition-all" width="120" height="120" loading="lazy">`;
             }
             return `<div class="${size} flex-shrink-0 rounded-[20px] border border-gray-200 ring-2 ring-[#F18602]/20 bg-[#FFF9F2] flex items-center justify-center" aria-hidden="true"><span class="font-extrabold text-[#5B2A7E] text-xl">${esc(initials(d.name))}</span></div>`;
@@ -630,7 +652,7 @@
 
                     const badges = [];
                     if (k.tahun && String(k.tahun).trim()) {
-                        badges.push(`<span class="inline-flex items-center px-2 py-0.5 rounded-full border border-gray-200 bg-gray-50 text-[11px] font-semibold text-gray-600">Tahun: ${esc(k.tahun)}</span>`);
+                        badges.push(`<span class="inline-flex items-center px-2 py-0.5 rounded-full border border-gray-200 bg-gray-50 text-[11px] font-semibold text-gray-600">${esc(T('Tahun: {y}', { y: k.tahun }))}</span>`);
                     }
                     if (k._jenis) {
                         badges.push(`<span class="inline-flex items-center px-2 py-0.5 rounded-full border border-orange-100 bg-[#FFF9F2] text-[11px] font-semibold text-[#C2410C]">${esc(k._jenis)}</span>`);
@@ -686,7 +708,7 @@
                             <p class="text-[11px] font-bold uppercase tracking-wider text-gray-400 mb-2">Database</p>
                             <div class="flex flex-wrap gap-2">${dbChips}</div>
                         </div>` : ''}
-                        <p id="karya-filter-count" class="text-xs text-gray-500">${works.length} dari ${works.length} karya · diurutkan tahun terbaru · klik judul untuk membuka tautan</p>
+                        <p id="karya-filter-count" class="text-xs text-gray-500">${esc(T('{n} dari {m} karya · diurutkan tahun terbaru · klik judul untuk membuka tautan', { n: works.length, m: works.length }))}</p>
                     </div>` : `<p class="text-xs text-gray-500 mb-4">${works.length} karya ilmiah · diurutkan tahun terbaru · klik judul untuk membuka tautan</p>`;
 
                 karyaHtml = `
@@ -770,7 +792,7 @@
                     });
                     if (listRoot) listRoot.innerHTML = renderItems(filtered);
                     if (countEl) {
-                        countEl.textContent = `${filtered.length} dari ${worksAll.length} karya · diurutkan tahun terbaru · klik judul untuk membuka tautan`;
+                        countEl.textContent = T('{n} dari {m} karya · diurutkan tahun terbaru · klik judul untuk membuka tautan', { n: filtered.length, m: worksAll.length });
                     }
                 }
 
@@ -858,7 +880,7 @@
                 const hay = [d.name, d.prodiLabel, d.homebase, d.expertise, d.email, d.jabatan, d.nidn, d.ndp, d.nuptk, d.role, d.pendidikan, ...(d.tags||[])].join(' ').toLowerCase();
                 return hay.includes(q);
             });
-            countEl.textContent = `Menampilkan ${filtered.length} dari ${data.length} dosen`;
+            countEl.textContent = T('Menampilkan {n} dari {m} dosen', { n: filtered.length, m: data.length });
             if (!filtered.length) {
                 grid.innerHTML = '';
                 empty.classList.remove('hidden');
@@ -907,6 +929,11 @@
 
         searchEl.addEventListener('input', apply);
         apply();
+
+        // Ikut berganti saat bahasa diganti (ID/EN)
+        if (window.FSTI_I18N && typeof window.FSTI_I18N.on === 'function') {
+            window.FSTI_I18N.on(function () { apply(); });
+        }
     })();
     </script>
 

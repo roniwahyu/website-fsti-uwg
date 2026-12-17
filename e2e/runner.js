@@ -1,7 +1,7 @@
 /**
  * FSTI UWG Malang - QA Automation E2E Runner
  * Senior QA Automation Engineer
- * Menjalankan 4 skenario secara berurutan dan menghasilkan laporan terstruktur
+ * Menjalankan 5 skenario secara berurutan dan menghasilkan laporan terstruktur
  */
 const fs = require('fs');
 const path = require('path');
@@ -9,6 +9,7 @@ const { testUIUX } = require('./scenario-1-ui-ux');
 const { testNavigationModal } = require('./scenario-2-navigation-modal');
 const { testStatistikAgregasi } = require('./scenario-3-statistik');
 const { testOfflineAssetGuard } = require('./scenario-4-offline-assetguard');
+const { testI18n } = require('./scenario-5-i18n');
 
 async function runAll() {
   console.log('\n');
@@ -63,6 +64,16 @@ async function runAll() {
     allResults.push({ scenario: 'Offline', testName: 'Runner Crash', status: 'FAIL', details: e.message });
   }
 
+  // Skenario 5
+  try {
+    const r5 = await testI18n();
+    allResults.push(...r5);
+    scenarioSummaries.push({ name: '5. Dwibahasa (ID/EN)', results: r5 });
+  } catch (e) {
+    console.error('Fatal error scenario 5', e);
+    allResults.push({ scenario: 'Dwibahasa', testName: 'Runner Crash', status: 'FAIL', details: e.message });
+  }
+
   // Hitung metrik
   const total = allResults.length;
   const pass = allResults.filter(r => r.status === 'PASS').length;
@@ -107,7 +118,7 @@ async function runAll() {
   md += `**Total Cases:** ${total} | **PASS:** ${pass} | **FAIL:** ${fail} | **WARN:** ${warn} | **Pass Rate:** ${passRate}%  \n\n`;
 
   md += `## Ringkasan Eksekutif\n\n`;
-  md += `Pengujian End-to-End dilakukan terhadap 4 skenario kritis yang merepresentasikan aspek UI/UX, keamanan navigasi modal, mesin agregasi data statistik, dan integritas sistem PWA luring. Secara keseluruhan, sistem menunjukkan **${passRate}% kelulusan**, dengan catatan implementasi premium static card dan AssetGuard Fail-Closed berjalan sesuai spesifikasi.\n\n`;
+  md += `Pengujian End-to-End dilakukan terhadap 5 skenario kritis yang merepresentasikan aspek UI/UX, keamanan navigasi modal, mesin agregasi data statistik, dan integritas sistem PWA luring. Secara keseluruhan, sistem menunjukkan **${passRate}% kelulusan**, dengan catatan implementasi premium static card dan AssetGuard Fail-Closed berjalan sesuai spesifikasi.\n\n`;
 
   md += `## Metrik Kelulusan Per Skenario\n\n`;
   md += `| No | Skenario | Total | PASS | FAIL | WARN | Pass Rate | Status |\n`;
@@ -167,7 +178,7 @@ async function runAll() {
     md += `- [${r.status}] **${r.testName}**  \n  ↳ ${r.details}\n`;
   });
   md += `\n**Analisis untuk Bab 3:**\n`;
-  md += `- Service Worker (\`service-worker.js\` v2026.31): Instalasi pre-cache CORE_ASSETS (HTML, CSS, JS, fonts, logo, CSV) via \`cache.addAll\`. Activate membersihkan cache lama. Fetch menggunakan Cache-First + Network-Fallback + background update: \`caches.match\` dulu, jika ada langsung kembalikan (0ms), sambil fetch jaringan diam-diam untuk update cache. Jika network gagal dan request HTML, fallback ke cached index.html. Pola ini memenuhi requirement \"memuat halaman secara utuh dari Cache Storage saat offline\".\n`;
+  md += `- Service Worker (\`service-worker.js\` v2026.32): Instalasi pre-cache CORE_ASSETS (HTML, CSS, JS, fonts, logo, CSV) via \`cache.addAll\`. Activate membersihkan cache lama. Fetch menggunakan Cache-First + Network-Fallback + background update: \`caches.match\` dulu, jika ada langsung kembalikan (0ms), sambil fetch jaringan diam-diam untuk update cache. Jika network gagal dan request HTML, fallback ke cached index.html. Pola ini memenuhi requirement \"memuat halaman secara utuh dari Cache Storage saat offline\".\n`;
   md += `- AssetGuard (\`js/asset-guard.js\`): guard overlay #fsti-asset-guard z-[99999] dengan loader spinner dan error box hidden. Verifikasi berurutan: (1) cek window.lucide & FSTIScriptLoaded, (2) cek styleSheets mengandung style.css atau getComputedStyle(body).color, (3) cek data halaman (FSTI_DOSEN etc), (4) cek header logo complete. Jika gagal setelah maxAttempts 30×100ms (3 detik), panggil showSystemError() yang menyembunyikan loader dan menampilkan error box \"Sistem Tidak Tersedia\" + generic message \"Mohon maaf, halaman tidak dapat dimuat...\" tanpa detail teknis/path. revealPage() menyembunyikan guard dengan opacity 0 → display none setelah 300ms.\n`;
   md += `- Injeksi kegagalan: saat styleSheets=[] (simulasi 404 style.css), verifyAllAssets setelah 1 attempt langsung showSystemError, error box visible, loader hidden, guard opacity 1 display flex → layar terkunci (Fail-Closed). Tidak ada kebocoran path server (tidak ada __dirname, /home/, stack).\n`;
   md += `- Keamanan: Fail-Closed mencegah user melihat halaman rusak tanpa CSS (yang bisa bocorkan struktur). Pesan generik melindungi informasi internal.\n\n`;
