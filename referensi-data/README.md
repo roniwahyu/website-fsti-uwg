@@ -5,7 +5,7 @@
 
 **Sumber:** repositori `website-fsti-uwg` (static PWA)  
 **Tanggal ekstraksi:** 2026-07-22  
-**Versi website acuan:** 2026.28 (lihat README & CHANGELOG proyek)
+**Versi website acuan:** 2026.30 (lihat README & CHANGELOG proyek)
 
 ---
 
@@ -15,8 +15,8 @@
 |----|------|-----|
 | 00 | [README.md](./README.md) | Indeks folder referensi |
 | 01 | [01-profil-fakultas.md](./01-profil-fakultas.md) | Identitas, sejarah, visi-misi, pimpinan, fasilitas, kontak |
-| 02 | [02-program-studi.md](./02-program-studi.md) | TI, SISTEKIN, Bisnis Digital (lengkap) |
-| 03 | [03-direktori-dosen.md](./03-direktori-dosen.md) | 14 dosen + biodata + ringkasan karya |
+| 02 | [02-program-studi.md](./02-program-studi.md) | TI, SiTI, Bisnis Digital (lengkap) |
+| 03 | [03-direktori-dosen.md](./03-direktori-dosen.md) | 15 dosen + biodata + ringkasan karya |
 | 04 | [04-penelitian.md](./04-penelitian.md) | Agregat karya penelitian seluruh dosen |
 | 05 | [05-pengabdian.md](./05-pengabdian.md) | Agregat karya pengabdian masyarakat |
 | 06 | [06-alumni.md](./06-alumni.md) | Direktori & testimoni alumni |
@@ -34,7 +34,7 @@
 | Metrik | Nilai |
 |--------|------:|
 | Program studi | 3 |
-| Dosen / peneliti | 14 |
+| Dosen / peneliti | 15 |
 | Mahasiswa aktif (counter beranda) | 222 |
 | Mitra kerjasama | 15 |
 | Alumni (profil di website) | 15 |

@@ -11,7 +11,7 @@ Akses dokumen pedoman akademik dan informasi resmi untuk mendukung layanan akade
 | Dokumen | Status | Lokasi / Keterangan |
 |---------|--------|---------------------|
 | **Buku KPT Teknik Informatika 2023** | ✅ Tersedia | `assets/docs/buku-kpt-teknik-informatika-2023.pdf` — juga ditautkan dari halaman prodi TI |
-| **Buku KPT SISTEKIN** | ⏳ Segera Tersedia | Sedang finalisasi fakultas |
+| **Buku KPT SiTI** | ⏳ Segera Tersedia | Sedang finalisasi fakultas |
 | **Buku KPT Bisnis Digital** | ⏳ Segera Tersedia | Sedang finalisasi fakultas |
 | **Pedoman Skripsi FSTI** | ⏳ Segera Hadir | Panduan penulisan skripsi/TA: sistematika, format, tata tulis, bimbingan, ujian, etika akademik — seluruh prodi FSTI |
 | **Pedoman PKL FSTI** | ⏳ Segera Hadir | Panduan PKL/magang: pendaftaran, pelaksanaan, pembimbingan, pelaporan, penilaian |

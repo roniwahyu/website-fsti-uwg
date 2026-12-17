@@ -4,7 +4,7 @@
 ### Fakultas Sains dan Teknologi Informasi — Universitas Widya Gama Malang
 
 [![Build Status](https://img.shields.io/badge/Build-Passed-success?style=for-the-badge&logo=github)](https://github.com)
-[![Version](https://img.shields.io/badge/Version-2026.28-orange?style=for-the-badge)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/Version-2026.30-orange?style=for-the-badge)](CHANGELOG.md)
 [![Accessibility](https://img.shields.io/badge/Accessibility-WCAG%202.1%20AA%2FAAA-blue?style=for-the-badge)](CHANGELOG.md)
 [![Architecture](https://img.shields.io/badge/Architecture-Static%20PWA%20%7C%20Offline--Ready-purple?style=for-the-badge)](service-worker.js)
 [![PageSpeed](https://img.shields.io/badge/PageSpeed-100%2F100%20Zero%20CLS-00C853?style=for-the-badge)](CHANGELOG.md)
@@ -42,7 +42,7 @@ Project ini merupakan repositori resmi website portal publik **Fakultas Sains da
 
 Website ini menyajikan informasi lengkap mengenai:
 - Profil, sejarah, visi, misi, dan struktur organisasi fakultas.
-- Program studi unggulan S1 Teknik Informatika, S1 Sistem dan Teknologi Informasi (SISTEKIN), dan S1 Bisnis Digital (BISDIG).
+- Program studi unggulan S1 Teknik Informatika, S1 Sistem dan Teknologi Informasi (SiTI), dan S1 Bisnis Digital (BISDIG).
 - Direktori interaktif dosen dan peneliti beserta publikasi ilmiah, NUPTK, dan tautan pangkalan data (*SINTA, Google Scholar, ORCID, Scopus*).
 - **Tabel agregat Penelitian dan Pengabdian kepada Masyarakat** seluruh dosen FSTI dalam satu halaman masing-masing (600+ entri penelitian, 100+ entri pengabdian) dengan filter nama dosen, sorting tahun, dan tombol salin sitasi.
 - **Direktori Kerjasama Fakultas** (15 mitra: perguruan tinggi luar/dalam negeri, industri, lembaga pendidikan, dan yayasan) dalam susunan kartu visual.
@@ -62,7 +62,7 @@ Website ini menyajikan informasi lengkap mengenai:
 
 ### 2. Sistem Preloader Cerdas & Keamanan Aset (*AssetGuard / Fail-Closed Guard*)
 - **Sensor Validasi Real-Time (`js/asset-guard.js`)**: Setiap kali halaman dibuka, sistem memverifikasi integritas `style.css`, `lucide.min.js`, `script.js`, data global JS (`alumniData` / `dosenData`, serta `FSTI_KERJASAMA` / `FSTI_PRESTASI` pada halaman Kerjasama & Prestasi), dan gambar utama (Logo).
-- **Progressive Web App (`service-worker.js` & `manifest.json`)**: Dilengkapi mesin *Cache-First Service Worker v2026.28* yang menyimpan seluruh berkas HTML, CSS (termasuk `tailwind.css` hasil build lokal), JS, font, dan gambar WebP ke dalam *Cache Storage* peramban. Website dapat di-install sebagai aplikasi desktop/mobile dan bekerja 100% offline di dalam mode pesawat.
+- **Progressive Web App (`service-worker.js` & `manifest.json`)**: Dilengkapi mesin *Cache-First Service Worker v2026.30* yang menyimpan seluruh berkas HTML, CSS (termasuk `tailwind.css` hasil build lokal), JS, font, dan gambar WebP ke dalam *Cache Storage* peramban. Website dapat di-install sebagai aplikasi desktop/mobile dan bekerja 100% offline di dalam mode pesawat.
 - **Zero Layout Shift & Native Lazy Loading**: Seluruh gambar dipasangi atribut `width`, `height`, `loading="lazy"`, dan `decoding="async"`, menjamin stabilitas tata letak (CLS = 0.00) dan skor performa 100/100 di Google PageSpeed Insights.
 - **Mekanisme *Fail-Closed* Elegan**: Jika seluruh aset terverifikasi utuh, layar penahan memudar halus (`opacity: 0`). Jika ada satu saja aset yang rusak/hilang (`404 Not Found`), sistem langsung mengunci layar dengan pesan error putih bersih bergaya FSTI (**"Sistem Tidak Tersedia"**) tanpa membocorkan struktur path server atau keterangan teknis.
 
@@ -97,7 +97,7 @@ Website ini menyajikan informasi lengkap mengenai:
 |---|---|---|
 | **Beranda** | `index.html` | Portal utama; Hero fluid typography, kutipan Dekan, 3 prodi unggulan, sorotan prestasi, galeri auto-scroll non-stop, dan testimoni alumni. |
 | **Profil Fakultas** | `tentang.html` | Sejarah, visi-misi, struktur organisasi, profil kepemimpinan (dengan data resmi NUPTK), serta sarana fasilitas laboratorium/ruang kelas. |
-| **Direktori Dosen** | `direktori-dosen.html` | Direktori interaktif 14 pengajar/peneliti FSTI dilengkapi pencarian RAM instan, filter jenis & database karya ilmiah, serta modal biodata lengkap. |
+| **Direktori Dosen** | `direktori-dosen.html` | Direktori interaktif 15 pengajar/peneliti FSTI dilengkapi pencarian RAM instan, filter jenis & database karya ilmiah, serta modal biodata lengkap. |
 | **Penelitian Dosen** | `penelitian.html` | Tabel agregat 617 karya penelitian (2003–2026) seluruh dosen FSTI dalam satu halaman; filter nama dosen, sorting tahun (klik kolom/pilihan), muat bertahap, dan tombol ikon salin sitasi per baris. |
 | **Pengabdian Masyarakat** | `pengabdian.html` | Tabel agregat 108 karya pengabdian kepada masyarakat (2010–2026) seluruh dosen FSTI dalam satu halaman; fitur filter, sorting, dan salin sitasi serupa halaman Penelitian. |
 | **Kerjasama Fakultas** | `kerjasama.html` | Grid kartu ringkas 15 mitra kerjasama fakultas (7 perguruan tinggi luar negeri & program global, 8 mitra dalam negeri) berisi logo, jenis mitra, ruang lingkup wilayah, nama mitra, dan negara; dilengkapi filter jenis, pencarian, dan sorting nama. |
@@ -106,7 +106,7 @@ Website ini menyajikan informasi lengkap mengenai:
 | **Penerimaan Mahasiswa Baru** | `pmb.html` | Informasi jalur pendaftaran, 4 langkah alur SPMB, jadwal 3 gelombang, kelas (Reguler A / Karyawan B / Transfer & Alih Jenjang / RPL), rincian biaya, dan 3 program beasiswa (KIP-Kuliah, Unggul Mulia, SPP 1–2 Smt). |
 | **Pusat Unduhan & Dokumen** | `pusat-unduhan.html` | Pustaka dokumen resmi fakultas; Pedoman Skripsi & Pedoman PKL berstatus *Segera Hadir* sembari menunggu finalisasi dokumen resmi. |
 | **S1 Teknik Informatika** | `prodi/teknik-informatika.html` | Profil prodi berakreditasi Baik Sekali; fokus *Intelligent System*, 3 peminatan, sebaran mata kuliah, prospek karier, fasilitas lab jaringan/komputer, dan unduhan Buku KPT 2023 (PDF). |
-| **S1 Sistem dan Teknologi Informasi** | `prodi/sistem-teknologi-informasi.html` | Profil prodi SISTEKIN; fokus sistem cerdas berbasis AI, IoT, multimedia, UX, gamifikasi, mata kuliah unggulan, dan prospek karier. |
+| **S1 Sistem dan Teknologi Informasi** | `prodi/sistem-teknologi-informasi.html` | Profil prodi SiTI; fokus sistem cerdas berbasis AI, IoT, multimedia, UX, gamifikasi, mata kuliah unggulan, dan prospek karier. |
 | **S1 Bisnis Digital** | `prodi/bisnis-digital.html` | Profil prodi BISDIG; fokus *Technology-Driven Digital Business*, 4 peminatan/konsentrasi, mata kuliah inovasi startup, dan prospek karier global. |
 
 ---
@@ -119,7 +119,7 @@ website-fsti-uwg/
 ├── penelitian.html, pengabdian.html          # Tabel agregat karya dosen (Penelitian / Pengabdian)
 ├── kerjasama.html, prestasi.html             # Grid kartu mitra kerjasama Fakultas & daftar prestasi
 ├── manifest.json                             # Manifes PWA (nama aplikasi, ikon, theme color)
-├── service-worker.js                         # Mesin Cache-First PWA (cache v2026.28)
+├── service-worker.js                         # Mesin Cache-First PWA (cache v2026.30)
 ├── package.json, tailwind.config.js          # Toolchain build Tailwind lokal (npm run build:css)
 ├── README.md                                 # Dokumentasi & panduan arsitektur project
 ├── CHANGELOG.md                              # Log resmi riwayat pembaruan & revisi kode
@@ -136,7 +136,7 @@ website-fsti-uwg/
 │   ├── lucide.min.js                         # Pustaka ikon lokal mandiri (Offline Lucide)
 │   ├── script.js                             # Mesin interaksi, carousel a11y, & scroll history
 │   ├── alumni-data.js                        # Pangkalan data 15 alumni (window.FSTI_ALUMNI)
-│   ├── dosen-data.js                         # Pangkalan data 14 dosen & 725 karya (window.FSTI_DOSEN)
+│   ├── dosen-data.js                         # Pangkalan data 15 dosen & 725 karya (window.FSTI_DOSEN)
 │   ├── kerjasama-data.js                     # Pangkalan data 15 mitra kerjasama (window.FSTI_KERJASAMA)
 │   ├── prestasi-data.js                      # Pangkalan data prestasi fakultas (window.FSTI_PRESTASI)
 │   ├── util-tabel.js                         # Util tabel agregat: esc, toast, & salin-clipboard
@@ -160,7 +160,7 @@ website-fsti-uwg/
         ├── favicon.png, favicon.webp         # Ikon tab browser resmi FSTI (halaman memakai favicon.png)
         ├── logo-final.webp                   # Logo utama FSTI UWG Malang (.webp)
         ├── org-p8-0.webp                     # Bagan struktur organisasi fakultas (.webp)
-        ├── dosen/                            # 14 foto profil dosen (.webp)
+        ├── dosen/                            # 14 foto profil dosen (+ 1 avatar inisial) (.webp)
         ├── alumni/                           # 15 foto profil alumni (.webp)
         ├── fasilitas/                        # 7 foto laboratorium & ruang kelas (.webp)
         ├── kegiatan/                         # 12 foto kegiatan akademik & prestasi (.webp)
@@ -254,7 +254,7 @@ Setiap tombol Utama (Solid) maupun Kedua (Outline) wajib memenuhi kesamaan fisik
   * **Kalimat Deskripsi (P)**: Menggunakan warna Oranye FSTI penuh (**`text-[#F18602] font-medium`**) agar memberikan kontras warna yang menonjol dan berkarakter kuat. Dari segi ketentuan isi, wajib berupa **satu kalimat ringkas** yang merangkum isi halaman secara spesifik dan wajib diakhiri dengan penyebutan nama institusi resmi secara lengkap (**"FSTI Universitas Widya Gama Malang"** atau **"FSTI UWG Malang"**) sebagai jangkar branding yang kokoh.
   * **Bar Statistik Hero (Hero Stats Bar) [Opsional]**: Ringkasan angka kunci halaman di dalam hero, tepat di bawah deskripsi. Ketentuan:
     * **Cakupan**: Hanya untuk halaman berjenis **profil/identitas** (halaman Program Studi dan Profil Fakultas). Halaman fungsional (PMB, Direktori Dosen, Alumni, Pusat Unduhan, Penelitian, Pengabdian, Kerjasama, Prestasi) **tidak** menggunakannya karena data ringkasnya sudah tampil di toolbar/kontennya.
-    * **Jumlah**: Maksimal 5 statistik. Seluruh angka wajib nyata dan terverifikasi dari data resmi (CSV/data JS/konten resmi halaman), label menyesuaikan konteks tiap halaman (cth: "Peminatan" di TI/BISDIG, "Area Fokus" di SISTEKIN).
+    * **Jumlah**: Maksimal 5 statistik. Seluruh angka wajib nyata dan terverifikasi dari data resmi (CSV/data JS/konten resmi halaman), label menyesuaikan konteks tiap halaman (cth: "Peminatan" di TI/BISDIG, "Area Fokus" di SiTI).
     * **Struktur**: Berada di dalam container `.reveal` hero, diawali garis pemisah tipis `border-t border-white/10` dengan jarak `mt-10 md:mt-12 pt-8`.
     * **Gaya Angka & Label**: Angka `text-2xl md:text-3xl font-extrabold text-white`; label `text-[11px] md:text-xs font-bold uppercase tracking-wider text-[#F18602] mt-1`.
     * **Grid Responsif**: `grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-x-4 gap-y-6` (2 kolom di HP → 3 di tablet → 5 sejajar di desktop; sesuaikan kolom desktop dengan jumlah statistik). Bila jumlah ganjil, item terakhir diberi `col-span-2 sm:col-span-1` agar tampil seimbang di HP.
@@ -294,7 +294,7 @@ Website ini menggunakan arsitektur penyimpanan data langsung di dalam memori Jav
 
 ### Sumber Data Utama:
 1. **`js/alumni-data.js`**: Menyimpan array `window.FSTI_ALUMNI` (beserta alias `window.alumniData`) yang berisi informasi 15+ lulusan FSTI beserta jabatan, instansi, testimoni, foto `.webp`, dan tautan email/LinkedIn.
-2. **`js/dosen-data.js`**: Menyimpan array `window.FSTI_DOSEN` (beserta alias `window.dosenData`) yang berisi informasi 14+ dosen & peneliti FSTI beserta NUPTK, NIDN, jabatan fungsional, bidang keahlian, foto `.webp`, daftar karya ilmiah, serta tautan SINTA, Google Scholar, ORCID, Scopus, dan Garuda. **Penting:** halaman `penelitian.html` dan `pengabdian.html` mengagregasi otomatis dari array `karya` di berkas ini (kolom `jenis`: `"Penelitian"` / `"Pengabdian Masyarakat"`) — tidak perlu mengelola data terpisah untuk kedua halaman tersebut.
+2. **`js/dosen-data.js`**: Menyimpan array `window.FSTI_DOSEN` (beserta alias `window.dosenData`) yang berisi informasi 15+ dosen & peneliti FSTI beserta NUPTK, NIDN, jabatan fungsional, bidang keahlian, foto `.webp`, daftar karya ilmiah, serta tautan SINTA, Google Scholar, ORCID, Scopus, dan Garuda. **Penting:** halaman `penelitian.html` dan `pengabdian.html` mengagregasi otomatis dari array `karya` di berkas ini (kolom `jenis`: `"Penelitian"` / `"Pengabdian Masyarakat"`) — tidak perlu mengelola data terpisah untuk kedua halaman tersebut.
 3. **`js/kerjasama-data.js`**: Menyimpan array `window.FSTI_KERJASAMA` berisi daftar kerjasama fakultas (mitra, jenis, negara, bentuk, bidang, periode, status, logo, tautan) yang dirender oleh `kerjasama.html`.
 4. **`js/prestasi-data.js`**: Menyimpan array `window.FSTI_PRESTASI` berisi daftar prestasi akademik & non-akademik (tahun, nama prestasi, kategori, tingkat, peraih, asal, penyelenggara, foto) yang dirender oleh `prestasi.html`.
 

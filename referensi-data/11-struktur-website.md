@@ -6,7 +6,7 @@
 |---------|--------|--------|
 | Beranda | `index.html` | Hero, kutipan dekan, 3 prodi, sorotan prestasi, galeri, testimoni alumni, mitra, CTA PMB |
 | Profil Fakultas | `tentang.html` | Sejarah, visi-misi, struktur org, pimpinan, fasilitas |
-| Direktori Dosen | `direktori-dosen.html` | Pencarian, filter, modal biodata 14 dosen |
+| Direktori Dosen | `direktori-dosen.html` | Pencarian, filter, modal biodata 15 dosen |
 | Penelitian | `penelitian.html` | Tabel agregat penelitian + filter + salin sitasi |
 | Pengabdian | `pengabdian.html` | Tabel agregat pengabdian + filter + salin sitasi |
 | Kerjasama | `kerjasama.html` | Grid kartu mitra |
@@ -15,7 +15,7 @@
 | PMB | `pmb.html` | Jalur, jadwal, biaya, beasiswa |
 | Pusat Unduhan | `pusat-unduhan.html` | Dokumen akademik |
 | Prodi TI | `prodi/teknik-informatika.html` | Profil prodi TI |
-| Prodi SISTEKIN | `prodi/sistem-teknologi-informasi.html` | Profil prodi SISTEKIN |
+| Prodi SiTI | `prodi/sistem-teknologi-informasi.html` | Profil prodi SiTI |
 | Prodi BISDIG | `prodi/bisnis-digital.html` | Profil prodi Bisnis Digital |
 
 ## Navigasi Utama
@@ -104,5 +104,5 @@ website-fsti-uwg/
 
 ## Versi
 
-- Badge README: **Version 2026.28**
-- Service Worker cache version mengikuti rilis tersebut
+- Badge README: **Version 2026.30**
+- Service Worker cache version mengikuti rilis tersebut (cache `fsti-uwg-cache-v2026.30`)

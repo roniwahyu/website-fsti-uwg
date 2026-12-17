@@ -25,14 +25,14 @@
 
 > "FSTI UWG adalah wadah bagi inovator masa depan. Kami mencetak lulusan yang tidak hanya ahli teknologi, tapi juga memiliki jiwa wirausaha digital yang tangguh."
 >
-> — **Fitri Marisa, S.Kom., M.Pd., Ph.D.**, Dekan FSTI UWG
+> — **Prof. Ir. Fitri Marisa, S.Kom., M.Pd., Ph.D.**, Dekan FSTI UWG
 
 ## Statistik Ringkas (Beranda / Profil)
 
 | Metrik | Nilai di UI |
 |--------|-------------|
 | Program studi | 3 |
-| Dosen | 14 |
+| Dosen | 15 |
 | Mahasiswa aktif | 222 (counter beranda) |
 | Mitra kerja sama | 15 |
 | Tahun berdiri fakultas | 2025 |
@@ -49,7 +49,7 @@ FSTI dibentuk sebagai respons terhadap perkembangan ilmu pengetahuan, teknologi,
 |----|---------|-----------|------------|
 | 01 | 11 September 2025 | Pertimbangan Senat | Senat UWG memberi pertimbangan pembukaan FSTI (rapat kuorum: 22 dari 26 anggota) |
 | 02 | 13 Juni & 8 Oktober 2025 | Rapat YPPI | YPPI membahas persetujuan pembukaan berdasarkan Surat Rektor No. 575/PTS.030.H1/X/2025 |
-| 03 | 13 Oktober 2025 | Persetujuan Pembukaan | YPPI terbitkan Surat Persetujuan No. 91/YPPIWM/X/2025 — dua prodi awal: S1 TI & S1 SISTEKIN |
+| 03 | 13 Oktober 2025 | Persetujuan Pembukaan | YPPI terbitkan Surat Persetujuan No. 91/YPPIWM/X/2025 — dua prodi awal: S1 TI & S1 SiTI |
 
 ### Dasar Hukum / Dokumen
 
@@ -101,14 +101,15 @@ Struktur organisasi FSTI menyesuaikan Susunan Organisasi dan Tata Kerja Universi
 
 | Jabatan | Nama | NUPTK |
 |---------|------|-------|
-| Dekan FSTI | Fitri Marisa, S.Kom., M.Pd., Ph.D. | 7544756657230140 |
+| Dekan FSTI | Prof. Ir. Fitri Marisa, S.Kom., M.Pd., Ph.D. | 7544756657230140 |
 
 ### Pimpinan Program Studi
 
 | Jabatan | Nama | NUPTK |
 |---------|------|-------|
 | Kaprodi Teknik Informatika | Aviv Yuniar Rahman, S.T., M.T., Ph.D. | 5942766667130422 |
-| Kaprodi Bisnis Digital & SISTEKIN | Ahmad Fairuzabadi, S.Kom., M.Kom. | 7860771672130272 |
+| Kaprodi Bisnis Digital | Ahmad Fairuzabadi, S.Kom., M.Kom. | 7860771672130272 |
+| Kaprodi Sistem dan Teknologi Informasi (SiTI) | Syahroni Wahyu Iriananda, S.Kom., M.T. | 9357760661130160 |
 
 ## Fasilitas Fakultas
 
@@ -124,7 +125,7 @@ Struktur organisasi FSTI menyesuaikan Susunan Organisasi dan Tata Kerja Universi
 ## Program Studi di Bawah FSTI
 
 1. **S1 Teknik Informatika** — Intelligent System (AI, komputasi cerdas, rekayasa perangkat lunak) — Akreditasi **Baik Sekali**
-2. **S1 Sistem dan Teknologi Informasi (SISTEKIN)** — Sistem & TI Cerdas (AI, IoT, multimedia, UX, gamifikasi) — Akreditasi **Baik**
+2. **S1 Sistem dan Teknologi Informasi (SiTI)** — Sistem & TI Cerdas (AI, IoT, multimedia, UX, gamifikasi) — Akreditasi **Baik**
 3. **S1 Bisnis Digital (BISDIG)** — Technology-Driven Digital Business — Akreditasi **Baik**
 
 ## Target Audiens Website (dari README proyek)
