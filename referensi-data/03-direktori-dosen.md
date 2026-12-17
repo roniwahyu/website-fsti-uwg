@@ -19,7 +19,7 @@
 | 10 | Aviv Yuniar Rahman, S.T., M.T., Ph.D. | Teknik Informatika | Ketua Program Studi S1 Teknik Informatika (Kaprodi) | Lektor | aviv@widyagama.ac.id |
 | 11 | Syahroni Wahyu Iriananda, S.Kom., M.T. | Sistem dan Teknologi Informasi | Ketua Program Studi S1 Sistem dan Teknologi Informasi (Kaprodi SiTI) | Lektor | syahroni@widyagama.ac.id |
 | 12 | Firman Nurdiyansyah, S.Kom., M.M. | Teknik Informatika | Dosen S1 Teknik Informatika (FSTI) | Lektor | firmannurdiyansyah7@gmail.com |
-| 13 | Fitri Marisa, S.Kom., M.Pd., Ph.D. | Teknik Informatika | Dekan Fakultas Sains dan Teknologi Informasi (FSTI) UWG | Lektor Kepala | fitrimarisa@widyagama.ac.id |
+| 13 | Prof. Ir. Fitri Marisa, S.Kom., M.Pd., Ph.D. | Teknik Informatika | Dekan Fakultas Sains dan Teknologi Informasi (FSTI) UWG | Lektor Kepala | fitrimarisa@widyagama.ac.id |
 | 14 | Dr. Istiadi, S.T., M.T. | Teknik Informatika | Dosen S1 Teknik Informatika (FSTI) | Lektor Kepala | istiadi@widyagama.ac.id |
 | 15 | Yusriel Ardian, S.Kom., M.Kom. | Sistem dan Teknologi Informasi | Dosen S1 SiTI (FSTI) | Lektor | — |
 
@@ -890,12 +890,12 @@
 
 ---
 
-### 13. Fitri Marisa, S.Kom., M.Pd., Ph.D.
+### 13. Prof. Ir. Fitri Marisa, S.Kom., M.Pd., Ph.D.
 
 | Field | Nilai |
 |-------|-------|
 | ID | 13 |
-| Nama | Fitri Marisa, S.Kom., M.Pd., Ph.D. |
+| Nama | Prof. Ir. Fitri Marisa, S.Kom., M.Pd., Ph.D. |
 | Kode Prodi | TI |
 | Prodi | Teknik Informatika |
 | Homebase | S1 - Teknik Informatika |

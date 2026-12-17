@@ -3116,7 +3116,7 @@ window.FSTI_DOSEN = [
  },
  {
   "id": 13,
-  "name": "Fitri Marisa, S.Kom., M.Pd., Ph.D.",
+  "name": "Prof. Ir. Fitri Marisa, S.Kom., M.Pd., Ph.D.",
   "prodi": "TI",
   "prodiLabel": "Teknik Informatika",
   "homebase": "S1 - Teknik Informatika",

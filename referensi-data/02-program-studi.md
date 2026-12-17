@@ -102,7 +102,7 @@ Ruang kelas · Lab Jaringan · Lab Komputer · Software penunjang · Pembelajara
 | Nama | Peran | Keahlian |
 |------|-------|----------|
 | Aviv Yuniar Rahman, S.T., M.T., Ph.D. | Kaprodi | Image Processing, Computer Vision, Deep Learning, NLP |
-| Fitri Marisa, S.Kom., M.Pd., Ph.D. | Dosen (Dekan FSTI) | Computer Support Learning, Data Mining, Gamification |
+| Prof. Ir. Fitri Marisa, S.Kom., M.Pd., Ph.D. | Dosen (Dekan FSTI) | Computer Support Learning, Data Mining, Gamification |
 | Firman Nurdiyansyah, S.Kom., M.M. | Dosen | Machine Learning, Digital Marketing, Data Mining |
 | Dr. Istiadi, S.T., M.T. | Dosen | Electronic & IT, Expert System, Semantic Technology |
 

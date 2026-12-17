@@ -70,7 +70,7 @@ Pengujian E2E otomatis komprehensif dilakukan dengan peran **Senior QA Automatio
 
 | Sub-Skenario | Prosedur | Ekspektasi | Hasil | Bukti |
 |---|---|---|---|---|
-| 4.1 Service Worker Pre-cache | Parse `service-worker.js` v2026.29, cek CORE_ASSETS | CACHE_NAME ada, 33 aset termasuk style.css, install+activate+fetch | **PASS** | `includes style.css=true`, `install+addAll=true`, `fetch Cache-First=true` |
+| 4.1 Service Worker Pre-cache | Parse `service-worker.js` v2026.30, cek CORE_ASSETS | CACHE_NAME ada, 33 aset termasuk style.css, install+activate+fetch | **PASS** | `includes style.css=true`, `install+addAll=true`, `fetch Cache-First=true` |
 | 4.2 PWA Manifest | Parse `manifest.json` | Valid, themeColor #5B2A7E | **PASS** | `name=FSTI...`, `theme=#5B2A7E` |
 | 4.3 Simulasi Offline | Mock `caches.match`, set `navigator.onLine=false` | `index.html` ter-load dari CacheStorage | **PASS** | `cachedResponseExists=true`, `status=200` |
 | 4.4 AssetGuard Element | Cek `#fsti-asset-guard`, `#fsti-guard-loader`, `#fsti-guard-error` | Ada loader + pesan "Sistem Tidak Tersedia" | **PASS** | Semua elemen ada, z-[99999], transition |

@@ -25,7 +25,7 @@
 
 > "FSTI UWG adalah wadah bagi inovator masa depan. Kami mencetak lulusan yang tidak hanya ahli teknologi, tapi juga memiliki jiwa wirausaha digital yang tangguh."
 >
-> — **Fitri Marisa, S.Kom., M.Pd., Ph.D.**, Dekan FSTI UWG
+> — **Prof. Ir. Fitri Marisa, S.Kom., M.Pd., Ph.D.**, Dekan FSTI UWG
 
 ## Statistik Ringkas (Beranda / Profil)
 
@@ -101,7 +101,7 @@ Struktur organisasi FSTI menyesuaikan Susunan Organisasi dan Tata Kerja Universi
 
 | Jabatan | Nama | NUPTK |
 |---------|------|-------|
-| Dekan FSTI | Fitri Marisa, S.Kom., M.Pd., Ph.D. | 7544756657230140 |
+| Dekan FSTI | Prof. Ir. Fitri Marisa, S.Kom., M.Pd., Ph.D. | 7544756657230140 |
 
 ### Pimpinan Program Studi
 

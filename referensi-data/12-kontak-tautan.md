@@ -48,7 +48,7 @@ Bank **BTN**
 - Aviv Yuniar Rahman, S.T., M.T., Ph.D.: aviv@widyagama.ac.id
 - Syahroni Wahyu Iriananda, S.Kom., M.T.: syahroni@widyagama.ac.id
 - Firman Nurdiyansyah, S.Kom., M.M.: firmannurdiyansyah7@gmail.com
-- Fitri Marisa, S.Kom., M.Pd., Ph.D.: fitrimarisa@widyagama.ac.id
+- Prof. Ir. Fitri Marisa, S.Kom., M.Pd., Ph.D.: fitrimarisa@widyagama.ac.id
 - Dr. Istiadi, S.T., M.T.: istiadi@widyagama.ac.id
 - Yusriel Ardian, S.Kom., M.Kom.: — (belum tersedia di direktori)
 

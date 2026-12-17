@@ -17,10 +17,14 @@ Semua catatan revisi, perbaikan, dan pemeliharaan website dicatat secara ringkas
 - **`tentang.html`**: statistik hero "Dosen" 14 → **15**; grid "Pimpinan Program Studi" menjadi 3 kolom (`md:grid-cols-3`) dengan kartu Kaprodi SiTI (Syahroni Wahyu Iriananda, NUPTK 9357760661130160) dan badge Fairuzabadi dikoreksi menjadi "Kaprodi Bisnis Digital".
 - **`index.html`**: counter statistik "Dosen" `data-count` 14 → **15**.
 - **`data/biodata-dosen.csv`**: jabatan Fairuzabadi & Syahroni diperbarui sesuai data baru, ditambah baris ID 15 (Yusriel Ardian), total menjadi 15 baris dosen.
-- **`referensi-data/`**: `01-profil-fakultas.md` (jumlah dosen 15, tabel pimpinan prodi dipecah per prodi), `02-program-studi.md` (TI 4 dosen homebase, SiTI 5 dosen homebase dengan Kaprodi Syahroni, daftar dosen SiTI memuat Yusriel, baris perbandingan Kaprodi), `03-direktori-dosen.md` (total 15 dosen, distribusi BD 4 / SiTI 7 / TI 4 (termasuk Devi Septiani & Mamba'us Sa'adah), profil 1, 11, dan profil baru 15), `04-penelitian.md` & `05-pengabdian.md` (prodi Syahroni → Sistem dan Teknologi Informasi), `11-struktur-website.md`, `12-kontak-tautan.md`, `README.md` (versi acuan 2026.29, 15 dosen).
-- **`README.md`**: badge versi & cache Service Worker → **2026.29**, jumlah dosen → 15.
-- **`service-worker.js`**: bump cache `fsti-uwg-cache-v2026.28` → **`fsti-uwg-cache-v2026.29`**.
-- **`e2e/`**: mock cache pada `scenario-4-offline-assetguard.js` serta referensi versi pada `runner.js`, `BAB3-RINGKASAN-METRIK.md`, dan `LAPORAN-E2E-QA-FSTI-UWG.md` diselaraskan ke `v2026.29`.
+- **`referensi-data/`**: `01-profil-fakultas.md` (jumlah dosen 15, tabel pimpinan prodi dipecah per prodi), `02-program-studi.md` (TI 4 dosen homebase, SiTI 5 dosen homebase dengan Kaprodi Syahroni, daftar dosen SiTI memuat Yusriel, baris perbandingan Kaprodi), `03-direktori-dosen.md` (total 15 dosen, distribusi BD 4 / SiTI 7 / TI 4 (termasuk Devi Septiani & Mamba'us Sa'adah), profil 1, 11, dan profil baru 15), `04-penelitian.md` & `05-pengabdian.md` (prodi Syahroni → Sistem dan Teknologi Informasi), `11-struktur-website.md`, `12-kontak-tautan.md`, `README.md` (versi acuan 2026.30, 15 dosen).
+- **`README.md`**: badge versi & cache Service Worker → **2026.30**, jumlah dosen → 15.
+- **`service-worker.js`**: bump cache `fsti-uwg-cache-v2026.28` → **`fsti-uwg-cache-v2026.30`**.
+- **`e2e/`**: mock cache pada `scenario-4-offline-assetguard.js` serta referensi versi pada `runner.js`, `BAB3-RINGKASAN-METRIK.md`, dan `LAPORAN-E2E-QA-FSTI-UWG.md` diselaraskan ke `v2026.30`.
+
+#### Gelar Dekan
+- Nama Dekan FSTI **Fitri Marisa, S.Kom., M.Pd., Ph.D.** diperbarui menjadi **Prof. Ir. Fitri Marisa, S.Kom., M.Pd., Ph.D.** di `js/dosen-data.js`, `data/biodata-dosen.csv`, `index.html`, `tentang.html`, `prodi/teknik-informatika.html`, `referensi-data/` (01, 02, 03, 04, 05, 12), dan `data/Karya-Ilmiah-dosen-FSTI-clean.csv`.
+- Bump cache Service Worker `v2026.29` → **`v2026.30`** (`service-worker.js`, mock & dokumen e2e, README, referensi-data).
 
 #### Penamaan Program Studi
 - Seluruh singkatan prodi **SISTEKIN** diganti menjadi **SiTI** (Sistem dan Teknologi Informasi) di halaman (badge Kaprodi SiTI di `tentang.html`, judul kartu Buku KPT SiTI, teks prodi), `js/dosen-data.js` (homebase & jabatan dosen), `data/biodata-dosen.csv`, `referensi-data/`, dan `README.md`; nama panjang resmi tetap "Sistem dan Teknologi Informasi". Nilai kode internal `prodi: "STEI"` pada `dosen-data.js` dan tombol filter direktori tidak diubah.
