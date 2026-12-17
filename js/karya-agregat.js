@@ -16,6 +16,14 @@
 (function () {
     'use strict';
 
+    var T = function (str, vars) {
+        if (window.FSTI_I18N) return window.FSTI_I18N.t(str, vars);
+        if (!vars) return str;
+        return String(str).replace(/\{(\w+)\}/g, function (m, k) {
+            return Object.prototype.hasOwnProperty.call(vars, k) ? String(vars[k]) : m;
+        });
+    };
+
     function initKaryaAgregat() {
         var cfg = window.FSTI_KARYA_PAGE || {};
         var dosen = window.FSTI_DOSEN;
@@ -83,7 +91,7 @@
             var counts = {};
             rows.forEach(function (r) { counts[r.dosen] = (counts[r.dosen] || 0) + 1; });
             var names = Object.keys(counts).sort(function (a, b) { return a.localeCompare(b, 'id'); });
-            var opts = ['<option value="">Semua Dosen (' + names.length + ')</option>'];
+            var opts = ['<option value="">' + T('Semua Dosen') + ' (' + names.length + ')</option>'];
             names.forEach(function (n) {
                 opts.push('<option value="' + U.esc(n) + '">' + U.esc(n) + ' (' + counts[n] + ')</option>');
             });
@@ -122,7 +130,7 @@
         /* ---------- 5. Render baris ---------- */
         function sitasi(r) {
             var parts = r.judul + '. ' + r.dosen + (r.tahunRaw ? ' (' + r.tahunRaw + ').' : '.');
-            if (r.db) parts += ' Terindeks: ' + r.db + '.';
+            if (r.db) parts += ' ' + T('Terindeks') + ': ' + r.db + '.';
             if (r.link) parts += ' ' + r.link;
             return parts;
         }
@@ -136,9 +144,9 @@
 
         function rowHtml(r, idx) {
             var linkCell = r.link
-                ? '<a href="' + U.esc(r.link) + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-9 h-9 rounded-xl border-2 border-gray-200 text-[#5B2A7E] hover:border-[#F18602] hover:text-[#D97200] hover:bg-[#FFF9F2] transition-colors" aria-label="Buka tautan sumber: ' + U.esc(r.judul) + '" title="Buka tautan sumber"><i data-lucide="external-link" class="w-4 h-4"></i></a>'
+                ? '<a href="' + U.esc(r.link) + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-9 h-9 rounded-xl border-2 border-gray-200 text-[#5B2A7E] hover:border-[#F18602] hover:text-[#D97200] hover:bg-[#FFF9F2] transition-colors" aria-label="' + T('Buka tautan sumber') + ': ' + U.esc(r.judul) + '" title="' + T('Buka tautan sumber') + '"><i data-lucide="external-link" class="w-4 h-4"></i></a>'
                 : '<span class="text-gray-400 text-xs">—</span>';
-            var copyCell = '<button type="button" data-copy-text="' + U.esc(sitasi(r)) + '" class="inline-flex items-center justify-center w-9 h-9 rounded-xl border-2 border-gray-200 text-[#5B2A7E] hover:border-[#F18602] hover:text-[#D97200] hover:bg-[#FFF9F2] transition-colors cursor-pointer" aria-label="Salin sitasi: ' + U.esc(r.judul) + '" title="Salin sitasi"><i data-lucide="copy" class="w-4 h-4"></i></button>';
+            var copyCell = '<button type="button" data-copy-text="' + U.esc(sitasi(r)) + '" class="inline-flex items-center justify-center w-9 h-9 rounded-xl border-2 border-gray-200 text-[#5B2A7E] hover:border-[#F18602] hover:text-[#D97200] hover:bg-[#FFF9F2] transition-colors cursor-pointer" aria-label="' + T('Salin sitasi') + ': ' + U.esc(r.judul) + '" title="' + T('Salin sitasi') + '"><i data-lucide="copy" class="w-4 h-4"></i></button>';
             return '<tr class="border-b border-gray-100 last:border-0 hover:bg-[#FFF9F2]/60 transition-colors">'
                 + '<td class="py-3.5 px-4 text-xs text-gray-400 font-semibold align-top whitespace-nowrap">' + (idx + 1) + '</td>'
                 + '<td class="py-3.5 px-4 align-top min-w-[280px]"><span class="font-semibold text-[#1A1026] leading-snug text-sm">' + U.esc(r.judul) + '</span></td>'
@@ -160,8 +168,8 @@
             if (els.thTahunBtn) {
                 var icon = state.sort === 'tahun-asc' ? 'chevron-up' : (state.sort === 'tahun-desc' ? 'chevron-down' : 'chevrons-up-down');
                 var lbl = state.sort === 'tahun-desc' ? 'terbaru ke terlama' : (state.sort === 'tahun-asc' ? 'terlama ke terbaru' : 'tidak diurutkan');
-                els.thTahunBtn.innerHTML = 'Tahun <i data-lucide="' + icon + '" class="w-3.5 h-3.5"></i>';
-                els.thTahunBtn.setAttribute('aria-label', 'Urutkan berdasarkan tahun (saat ini: ' + lbl + '). Klik untuk mengubah arah urutan.');
+                els.thTahunBtn.innerHTML = T('Tahun') + ' <i data-lucide="' + icon + '" class="w-3.5 h-3.5"></i>';
+                els.thTahunBtn.setAttribute('aria-label', T('Urutkan berdasarkan tahun') + ' (' + T('saat ini') + ': ' + T(lbl) + '). ' + T('Klik untuk mengubah arah urutan.'));
             }
         }
 
@@ -173,9 +181,24 @@
             els.tbody.innerHTML = html;
 
             if (els.count) {
-                els.count.innerHTML = list.length === 0
-                    ? 'Tidak ada entri yang cocok.'
-                    : 'Menampilkan <strong class="text-[#1A1026]">' + visible.length.toLocaleString('id-ID') + '</strong> dari <strong class="text-[#1A1026]">' + list.length.toLocaleString('id-ID') + '</strong> entri ' + U.esc(cfg.labelJenis || cfg.jenis) + (state.dosen ? ' oleh <strong class="text-[#1A1026]">' + U.esc(state.dosen) + '</strong>' : ' dari seluruh dosen FSTI') + '.';
+                if (list.length === 0) {
+                    els.count.innerHTML = T('Tidak ada entri yang cocok.');
+                } else {
+                    var vars = {
+                        n: visible.length.toLocaleString('id-ID'),
+                        m: list.length.toLocaleString('id-ID'),
+                        label: U.esc(T(cfg.labelJenis || cfg.jenis)),
+                        dosen: U.esc(state.dosen || '')
+                    };
+                    var tpl = state.dosen
+                        ? 'Menampilkan <strong>{n}</strong> dari <strong>{m}</strong> entri {label} oleh <strong>{dosen}</strong>'
+                        : 'Menampilkan <strong>{n}</strong> dari <strong>{m}</strong> entri {label} dari seluruh dosen FSTI';
+                    var htmlCount = T(tpl, vars);
+                    if (!/\.$/.test(htmlCount)) htmlCount += '.';
+                    // Rapikan titik ganda saat nama dosen berakhiran gelar bertitik (mis. "M.Cs.")
+                    if (/\.<\/strong>\.$/.test(htmlCount)) htmlCount = htmlCount.slice(0, -1);
+                    els.count.innerHTML = htmlCount;
+                }
             }
 
             var isEmpty = list.length === 0;
@@ -239,6 +262,11 @@
         }
 
         render();
+
+        // Ikut berganti saat pengguna menekan sakelar bahasa (ID/EN)
+        if (window.FSTI_I18N && typeof window.FSTI_I18N.on === 'function') {
+            window.FSTI_I18N.on(function () { render(); });
+        }
     }
 
     if (document.readyState === 'loading') {

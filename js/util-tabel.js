@@ -99,7 +99,8 @@
         var text = btn.getAttribute('data-copy-text') || '';
         if (!text.trim()) return;
         copyText(text).then(function (ok) {
-            toast(ok ? 'Tersalin ke clipboard' : 'Gagal menyalin teks', ok);
+            var tt = window.FSTI_I18N ? window.FSTI_I18N.t : function (x) { return x; };
+            toast(ok ? tt('Tersalin ke clipboard') : tt('Gagal menyalin teks'), ok);
             if (ok) swapIcon(btn);
         });
     });

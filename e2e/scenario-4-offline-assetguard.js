@@ -51,7 +51,7 @@ async function testOfflineAssetGuard() {
     Object.defineProperty(window.navigator, 'onLine', { value: false, configurable: true });
     
     let cacheStorageMock = {
-      'fsti-uwg-cache-v2026.31': {
+      'fsti-uwg-cache-v2026.32': {
         './index.html': '<html>cached</html>',
         './css/style.css': 'body{}',
         './css/tailwind.css': '/* tailwind */'
@@ -73,7 +73,7 @@ async function testOfflineAssetGuard() {
         }
         // Fallback to index.html for HTML requests (offline logic)
         if (url.includes('text/html') || url.endsWith('.html') || url === 'http://localhost/') {
-          return { status: 200, text: async () => cacheStorageMock['fsti-uwg-cache-v2026.31']['./index.html'] };
+          return { status: 200, text: async () => cacheStorageMock['fsti-uwg-cache-v2026.32']['./index.html'] };
         }
         return undefined;
       },

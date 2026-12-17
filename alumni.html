@@ -36,6 +36,7 @@
     </div>
 </div>
 <script src="js/asset-guard.js"></script>
+<script src="js/i18n.js"></script>
     <!-- Header / Navigation -->
     <header class="fixed top-0 left-0 w-full z-50 bg-white border-b border-gray-100 border-t-4 border-t-[#F18602]">
         <nav class="container mx-auto px-4 md:px-6 py-0 flex justify-between items-center">
@@ -104,9 +105,15 @@
                 <a href="pmb.html" class="py-5 hover:text-[#F18602] transition-colors">PMB</a>
             </div>
 
-            <button id="menu-btn" type="button" class="lg:hidden text-fsti-purple p-2 rounded-xl hover:bg-[#FFF9F2] hover:text-[#F18602] active:scale-[0.92] transition-all duration-200" aria-label="Buka menu" aria-expanded="false" aria-controls="mobile-menu">
-                <i data-lucide="menu" class="w-8 h-8"></i>
-            </button>
+            <div class="flex items-center gap-1.5 sm:gap-2">
+                <div id="lang-toggle" role="group" aria-label="Pilih bahasa">
+                    <button type="button" class="lang-opt is-active" data-lang-opt="id" aria-pressed="true" aria-label="Bahasa Indonesia" title="Bahasa Indonesia">ID</button>
+                    <button type="button" class="lang-opt" data-lang-opt="en" aria-pressed="false" aria-label="English" title="English">EN</button>
+                </div>
+                <button id="menu-btn" type="button" class="lg:hidden text-fsti-purple p-2 rounded-xl hover:bg-[#FFF9F2] hover:text-[#F18602] active:scale-[0.92] transition-all duration-200" aria-label="Buka menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <i data-lucide="menu" class="w-8 h-8"></i>
+                </button>
+            </div>
         </nav>
 
         <!-- Mobile Menu -->
@@ -262,6 +269,14 @@
         const modalClose = document.getElementById('alumni-modal-close');
         const modalBackdrop = document.getElementById('alumni-modal-backdrop');
 
+        var T = function (str, vars) {
+            if (window.FSTI_I18N) return window.FSTI_I18N.t(str, vars);
+            if (!vars) return str;
+            return String(str).replace(/\{(\w+)\}/g, function (m, k) {
+                return Object.prototype.hasOwnProperty.call(vars, k) ? String(vars[k]) : m;
+            });
+        };
+
         function esc(s){ return String(s||'').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
         function shortText(s, max=72){
             const text = String(s||'').trim();
@@ -273,10 +288,10 @@
             const fotoHtml = d.foto
                 ? `<img src="${esc(d.foto)}" alt="${esc(d.name)}" data-modal="true" data-modal-image="${esc(d.foto)}" data-modal-caption="${esc(d.name)}" data-modal-desc="${esc(d.jabatan || 'Alumni FSTI')} di ${esc(d.instansi || 'FSTI UWG')} - Alumni S1 Teknik Informatika FSTI UWG" data-group="alumni" class="w-14 h-14 rounded-full border-2 border-[#F18602] p-0.5 object-cover cursor-pointer hover:opacity-90 transition-all" width="56" height="56" loading="lazy" fetchpriority="low" decoding="async">`
                 : `<div class="w-14 h-14 rounded-full border-2 border-[#F18602] p-0.5 flex items-center justify-center bg-[#FFF9F2]"><span class="font-extrabold text-[#5B2A7E] text-sm">${esc(inisial)}</span></div>`;
-            const shortTesti = esc(shortText(d.testimoni || 'Belum ada testimoni.', 160));
+            const shortTesti = esc(shortText(T(d.testimoni || 'Belum ada testimoni.'), 160));
             const jabatan = shortText(d.jabatan || 'Alumni FSTI', 58);
-            const instansi = shortText(d.instansi || (d.tahunLulus ? `Lulusan ${d.tahunLulus}` : 'FSTI UWG Malang'), 58);
-            const lulusBadge = d.tahunLulus ? `<span class="mt-3 inline-flex self-center rounded-full bg-[#FFF9F2] border border-orange-100 px-3 py-1 text-[11px] font-bold text-[#C2410C]">Lulus ${esc(d.tahunLulus)}</span>` : '';
+            const instansi = shortText(d.instansi || (d.tahunLulus ? T('Lulusan {y}', { y: d.tahunLulus }) : 'FSTI UWG Malang'), 58);
+            const lulusBadge = d.tahunLulus ? `<span class="mt-3 inline-flex self-center rounded-full bg-[#FFF9F2] border border-orange-100 px-3 py-1 text-[11px] font-bold text-[#C2410C]">${esc(T('Lulus {y}', { y: d.tahunLulus }))}</span>` : '';
             return `
             <article class="testimonial-card alumni-testimonial-card bg-white p-8 rounded-[28px] border border-gray-200 h-full flex flex-col" data-name="${esc(d.name.toLowerCase())}" data-jabatan="${esc((d.jabatan+' '+d.instansi).toLowerCase())}">
                 <div class="testimonial-identity">
@@ -291,13 +306,13 @@
                 <div class="testimonial-quote flex-1">
                     <p class="text-gray-600 italic leading-relaxed">“${shortTesti}”</p>
                 </div>
-                <button type="button" class="mt-auto pt-5 inline-flex items-center justify-center gap-1 text-sm font-bold text-[#5B2A7E] hover:text-[#F18602] transition-colors testimoni-btn" data-id="${d.id}">Lihat testimoni lengkap <span class="detail-arrow">&gt;</span></button>
+                <button type="button" class="mt-auto pt-5 inline-flex items-center justify-center gap-1 text-sm font-bold text-[#5B2A7E] hover:text-[#F18602] transition-colors testimoni-btn" data-id="${d.id}">${esc(T('Lihat testimoni lengkap'))} <span class="detail-arrow">&gt;</span></button>
             </article>`;
         }
 
         function render(list){
             grid.innerHTML = list.map(cardHtml).join('');
-            countEl.textContent = `Menampilkan ${list.length} alumni`;
+            countEl.textContent = T('Menampilkan {n} alumni', { n: list.length });
             emptyEl.classList.toggle('hidden', list.length!==0);
             // bind buttons
             grid.querySelectorAll('.testimoni-btn').forEach(btn=>{
@@ -367,7 +382,7 @@
                             <h3 class="font-extrabold text-[#1A1026] text-lg leading-snug">${esc(d.name)}</h3>
                             <p class="text-sm font-bold text-[#5B2A7E] mt-1">${esc(jabatanText)}</p>
                             ${instansiText ? `<p class="text-xs text-gray-500 mt-0.5">${esc(instansiText)}</p>` : ''}
-                            ${d.tahunLulus ? `<span class="mt-2.5 inline-flex items-center px-3 py-1 rounded-full bg-white border border-orange-100 text-[11px] font-bold text-[#C2410C]">Lulus ${esc(d.tahunLulus)}</span>` : ''}
+                            ${d.tahunLulus ? `<span class="mt-2.5 inline-flex items-center px-3 py-1 rounded-full bg-white border border-orange-100 text-[11px] font-bold text-[#C2410C]">${esc(T('Lulus {y}', { y: d.tahunLulus }))}</span>` : ''}
                         </div>
                     </div>
                 </section>
@@ -380,7 +395,7 @@
                     </div>
                     <dl class="grid sm:grid-cols-2 gap-x-6 border-2 border-gray-100 rounded-[20px] overflow-hidden">
                         <div class="py-3 px-4 border-b border-gray-100">
-                            <dt class="text-xs font-bold uppercase tracking-wider text-gray-400 mb-1">Nama Lengkap</dt>
+                            <dt class="text-xs font-bold uppercase tracking-wider text-gray-400 mb-1">${esc(T('Nama Lengkap'))}</dt>
                             <dd class="text-sm text-[#1A1026] font-semibold">${esc(d.name)||'—'}</dd>
                         </div>
                         <div class="py-3 px-4 border-b border-gray-100">
@@ -388,15 +403,15 @@
                             <dd class="text-sm text-[#1A1026]">${esc(d.jabatan)||'—'}</dd>
                         </div>
                         <div class="py-3 px-4 border-b border-gray-100 sm:col-span-2">
-                            <dt class="text-xs font-bold uppercase tracking-wider text-gray-400 mb-1">Instansi</dt>
+                            <dt class="text-xs font-bold uppercase tracking-wider text-gray-400 mb-1">${esc(T('Instansi'))}</dt>
                             <dd class="text-sm text-[#1A1026]">${esc(d.instansi)||'—'}</dd>
                         </div>
                         <div class="py-3 px-4 border-b border-gray-100">
-                            <dt class="text-xs font-bold uppercase tracking-wider text-gray-400 mb-1">Tahun Masuk</dt>
+                            <dt class="text-xs font-bold uppercase tracking-wider text-gray-400 mb-1">${esc(T('Tahun Masuk'))}</dt>
                             <dd class="text-sm text-[#1A1026]">${esc(d.tahunMasuk)||'—'}</dd>
                         </div>
                         <div class="py-3 px-4">
-                            <dt class="text-xs font-bold uppercase tracking-wider text-gray-400 mb-1">Tahun Lulus</dt>
+                            <dt class="text-xs font-bold uppercase tracking-wider text-gray-400 mb-1">${esc(T('Tahun Lulus'))}</dt>
                             <dd class="text-sm text-[#1A1026]">${esc(d.tahunLulus)||'—'}</dd>
                         </div>
                     </dl>
@@ -408,7 +423,7 @@
                         <span class="w-1.5 h-5 rounded-full bg-[#F18602]"></span>
                         <h4 class="text-sm font-extrabold uppercase tracking-widest text-[#5B2A7E]">Testimoni</h4>
                     </div>
-                    <div class="bg-[#FFF9F2] border border-orange-100 rounded-[20px] p-5 sm:p-6 text-sm text-gray-600 leading-relaxed whitespace-pre-line">${esc(d.testimoni)||'Belum ada testimoni.'}</div>
+                    <div class="bg-[#FFF9F2] border border-orange-100 rounded-[20px] p-5 sm:p-6 text-sm text-gray-600 leading-relaxed whitespace-pre-line">${esc(T(d.testimoni)||T('Belum ada testimoni.'))}</div>
                 </section>
             `;
             modal.classList.remove('hidden');
@@ -492,6 +507,11 @@
 
         // initial
         render(data);
+
+        // Ikut berganti saat bahasa diganti (ID/EN)
+        if (window.FSTI_I18N && typeof window.FSTI_I18N.on === 'function') {
+            window.FSTI_I18N.on(function () { applyFilter(); });
+        }
     })();
     </script>
     <!-- FOOTER -->
