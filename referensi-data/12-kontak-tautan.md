@@ -50,6 +50,7 @@ Bank **BTN**
 - Firman Nurdiyansyah, S.Kom., M.M.: firmannurdiyansyah7@gmail.com
 - Fitri Marisa, S.Kom., M.Pd., Ph.D.: fitrimarisa@widyagama.ac.id
 - Dr. Istiadi, S.T., M.T.: istiadi@widyagama.ac.id
+- Yusriel Ardian, S.Kom., M.Kom.: — (belum tersedia di direktori)
 
 ## Pangkalan Data Ilmiah (contoh domain yang muncul di profil dosen)
 

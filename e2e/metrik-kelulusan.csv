@@ -15,7 +15,7 @@ Skenario,TestName,Status,Details
     color: #fff !important;
  
     backg"
-"Navigasi Riwayat - Proteksi Modal","Navigasi direktori-dosen.html & Render Grid","PASS","Grid cards rendered: 14, count text: Menampilkan 14 dari 14 dosen"
+"Navigasi Riwayat - Proteksi Modal","Navigasi direktori-dosen.html & Render Grid","PASS","Grid cards rendered: 15, count text: Menampilkan 15 dari 15 dosen"
 "Navigasi Riwayat - Proteksi Modal","Simulasi Klik Buka Modal Profil Detail","PASS","visible=true, aria-hidden=false, bodyOverflowHidden=true, openClass=true"
 "Navigasi Riwayat - Proteksi Modal","Verifikasi Focus Trap (fokus di dalam modal)","PASS","activeElement=BUTTON#dosen-modal-close, focusInsideModal=true, focusIsClose=true"
 "Navigasi Riwayat - Proteksi Modal","Verifikasi aria-hidden pada modal & background","PASS","modal aria-hidden=false, mainContent exists=true, logicFound=true"

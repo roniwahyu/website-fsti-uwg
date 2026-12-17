@@ -16,7 +16,7 @@ Ringkasan tiga program studi unggulan FSTI.
 | Total SKS | **146 SKS** |
 | Fokus keilmuan | **Intelligent System** |
 | Jumlah peminatan | 3 |
-| Dosen homebase | 5 |
+| Dosen homebase | 4 |
 | Kaprodi | Aviv Yuniar Rahman, S.T., M.T., Ph.D. |
 
 ### Deskripsi
@@ -105,7 +105,6 @@ Ruang kelas · Lab Jaringan · Lab Komputer · Software penunjang · Pembelajara
 | Fitri Marisa, S.Kom., M.Pd., Ph.D. | Dosen (Dekan FSTI) | Computer Support Learning, Data Mining, Gamification |
 | Firman Nurdiyansyah, S.Kom., M.M. | Dosen | Machine Learning, Digital Marketing, Data Mining |
 | Dr. Istiadi, S.T., M.T. | Dosen | Electronic & IT, Expert System, Semantic Technology |
-| Syahroni Wahyu Iriananda, S.Kom., M.T. | Dosen | AI, Text Mining, Decision Support System |
 
 ### Dokumen
 
@@ -113,11 +112,11 @@ Ruang kelas · Lab Jaringan · Lab Komputer · Software penunjang · Pembelajara
 
 ---
 
-## B. S1 Sistem dan Teknologi Informasi (SISTEKIN)
+## B. S1 Sistem dan Teknologi Informasi (SiTI)
 
 | Field | Nilai |
 |-------|-------|
-| Nama | Program Studi S-1 Sistem dan Teknologi Informasi (SISTEKIN) |
+| Nama | Program Studi S-1 Sistem dan Teknologi Informasi (SiTI) |
 | Tahun berdiri | 2025 (resmi **4 September 2025**) |
 | SK Pendirian | No. **747/B/O/2025** (SK Kemendiktisaintek) |
 | Riwayat | Program studi baru yang berdiri langsung di bawah FSTI UWG |
@@ -125,12 +124,12 @@ Ruang kelas · Lab Jaringan · Lab Komputer · Software penunjang · Pembelajara
 | Total SKS | **146 SKS** |
 | Fokus keilmuan | **Sistem dan Teknologi Informasi Cerdas** |
 | Area fokus | 4 (terintegrasi, bukan peminatan formal) |
-| Dosen homebase | 5 (+ Kaprodi merangkap dari BD) |
-| Kaprodi | Ahmad Fairuzabadi, S.Kom., M.Kom. |
+| Dosen homebase | 5 |
+| Kaprodi | Syahroni Wahyu Iriananda, S.Kom., M.T. |
 
 ### Deskripsi
 
-SISTEKIN mempelajari integrasi kecerdasan buatan, perangkat pintar, multimedia, pengalaman pengguna, dan sistem informasi untuk menghasilkan solusi digital yang utuh, mudah digunakan, dan relevan bagi masyarakat, UMKM, pendidikan, layanan publik, serta industri kreatif.
+SiTI mempelajari integrasi kecerdasan buatan, perangkat pintar, multimedia, pengalaman pengguna, dan sistem informasi untuk menghasilkan solusi digital yang utuh, mudah digunakan, dan relevan bagi masyarakat, UMKM, pendidikan, layanan publik, serta industri kreatif.
 
 ### Visi
 
@@ -196,20 +195,19 @@ Tag: Semantic Web · Business Intelligence · Smart City
 
 Ruang kelas · Lab Komputer · Software penunjang · PBL · Lab Multimedia & IoT · Ruang diskusi & kolaborasi
 
-### Dosen Homebase SISTEKIN
+### Dosen Homebase SiTI
 
 | Nama | Peran | Keahlian |
 |------|-------|----------|
-| Ahmad Fairuzabadi, S.Kom., M.Kom. | Kaprodi (merangkap Kaprodi BD) | HCI |
+| Syahroni Wahyu Iriananda, S.Kom., M.T. | Kaprodi SiTI | AI, Text Mining, Decision Support System |
 | Rangga Pahlevi Putra, S.Pd., M.T. | Dosen | Image Processing, Biometric System, Digital Marketing |
+| Yusriel Ardian, S.Kom., M.Kom. | Dosen | Computer Network, Image Processing, Information Technology |
 | Ismail Akbar, S.Kom., M.Kom. | Dosen | Learning-Augmented Optimization, Text Mining, AI |
 | Affi Nizar Suksmawati, S.Kom., M.Cs. | Dosen | Machine Learning, Expert System, Fuzzy Logic |
-| Devi Septiani, S.Kom., M.Kom. | Dosen | Manajemen SI, VR & AR, Multimedia 3D |
-| Mamba'us Sa'adah, S.ST., M.T. | Dosen | Multimedia, Audio Signal Processing |
 
 ### Dokumen
 
-- **Buku KPT SISTEKIN** — sedang finalisasi (*Segera Tersedia*)
+- **Buku KPT SiTI** — sedang finalisasi (*Segera Tersedia*)
 
 ---
 
@@ -301,7 +299,7 @@ Ruang kelas · Lab Komputer · Lab Multimedia Bisnis Digital · Software penunja
 
 | Nama | Peran | Keahlian |
 |------|-------|----------|
-| Ahmad Fairuzabadi, S.Kom., M.Kom. | Kaprodi BD & SISTEKIN | HCI |
+| Ahmad Fairuzabadi, S.Kom., M.Kom. | Kaprodi Bisnis Digital | HCI |
 | Niken Paramita, S.S., M.Pd. | Dosen | English Linguistics, ELT, Translation Studies |
 | Shaifany Fatriana Kadir, S.Kom., M.Kom. | Dosen | Machine Learning, Digital Marketing, Analisis Sentimen |
 | Dra. Wiwin Purnomowati, M.Si. | Dosen | Ekonomi Pembangunan, Kewirausahaan |
@@ -314,7 +312,7 @@ Ruang kelas · Lab Komputer · Lab Multimedia Bisnis Digital · Software penunja
 
 ## Perbandingan Cepat 3 Prodi
 
-| Aspek | Teknik Informatika | SISTEKIN | Bisnis Digital |
+| Aspek | Teknik Informatika | SiTI | Bisnis Digital |
 |-------|--------------------|----------|----------------|
 | Berdiri | 2011 | 2025 | 2023 |
 | SK | 113/E/O/2011 | 747/B/O/2025 | 364/E/O/2023 |
@@ -322,6 +320,6 @@ Ruang kelas · Lab Komputer · Lab Multimedia Bisnis Digital · Software penunja
 | SKS | 146 | 146 | 148 |
 | Fokus | Intelligent System | SI & TI Cerdas | Tech-Driven Digital Business |
 | Struktur pilihan | 3 peminatan | 4 area fokus (terintegrasi) | 4 peminatan |
-| Kaprodi | Aviv Yuniar Rahman, Ph.D. | Ahmad Fairuzabadi, M.Kom. | Ahmad Fairuzabadi, M.Kom. |
+| Kaprodi | Aviv Yuniar Rahman, Ph.D. | Syahroni Wahyu Iriananda, M.T. | Ahmad Fairuzabadi, M.Kom. |
 | SPP REG A | Rp 4.000.000 | Rp 3.500.000 | Rp 3.500.000 |
 | SPP REG B | Rp 5.000.000 | Rp 4.500.000 | Rp 4.500.000 |

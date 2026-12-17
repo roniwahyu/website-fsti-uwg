@@ -4,6 +4,37 @@ Semua catatan revisi, perbaikan, dan pemeliharaan website dicatat secara ringkas
 
 ---
 
+### [2026-12-17] - Penyesuaian Data Pimpinan Program Studi & Dosen (SiTI, TI, BD)
+
+#### Diubah
+- **`js/dosen-data.js`**:
+  - Ahmad Fairuzabadi kini tercatat hanya sebagai **Ketua Program Studi S1 Bisnis Digital** (`jabatan`: "Ketua Program Studi S1 Bisnis Digital (Kaprodi)", `role`: "Kaprodi BD, Dosen"); seluruh keterangan "merangkap Kaprodi SiTI" / "Kaprodi BD & SiTI" dihapus.
+  - Syahroni Wahyu Iriananda, S.Kom., M.T. dipindahkan homebase ke **S1 Sistem dan Teknologi Informasi (SiTI)** (`prodi`: `STEI`) dan ditetapkan sebagai **Kaprodi SiTI** (`jabatan`: "Ketua Program Studi S1 Sistem dan Teknologi Informasi (Kaprodi SiTI)", `role`: "Kaprodi SiTI, Dosen").
+  - Ditambahkan entri baru **Yusriel Ardian, S.Kom., M.Kom.** (ID 15, prodi STEI, NIDN 0713107503, NUPTK 3345753654131093, Lektor, S2 Magister Komputer Sekolah Tinggi Teknik Surabaya 2012, SINTA 163987, keahlian Computer Network/Image Processing/Information Technology, tanpa foto profil & belum ada entri karya).
+- **`prodi/sistem-teknologi-informasi.html`**: info-card Kaprodi diganti ke Syahroni Wahyu Iriananda; blok Direktori Dosen kini menampilkan Syahroni sebagai kartu Kaprodi SiTI, diikuti Rangga Pahlevi Putra, Yusriel Ardian (avatar inisial "YA"), Ismail Akbar, dan Affi Nizar Suksmawati; ringkasan metrik "5 Dosen Homebase" tetap dipertahankan.
+- **`prodi/teknik-informatika.html`**: statistik "Dosen Homebase" 5 → **4**; entri Syahroni dihapus dari daftar dosen homebase TI.
+- **`prodi/bisnis-digital.html`**: deskripsi modal Fairuzabadi disederhanakan menjadi Ketua Program Studi S1 Bisnis Digital FSTI UWG.
+- **`tentang.html`**: statistik hero "Dosen" 14 → **15**; grid "Pimpinan Program Studi" menjadi 3 kolom (`md:grid-cols-3`) dengan kartu Kaprodi SiTI (Syahroni Wahyu Iriananda, NUPTK 9357760661130160) dan badge Fairuzabadi dikoreksi menjadi "Kaprodi Bisnis Digital".
+- **`index.html`**: counter statistik "Dosen" `data-count` 14 → **15**.
+- **`data/biodata-dosen.csv`**: jabatan Fairuzabadi & Syahroni diperbarui sesuai data baru, ditambah baris ID 15 (Yusriel Ardian), total menjadi 15 baris dosen.
+- **`referensi-data/`**: `01-profil-fakultas.md` (jumlah dosen 15, tabel pimpinan prodi dipecah per prodi), `02-program-studi.md` (TI 4 dosen homebase, SiTI 5 dosen homebase dengan Kaprodi Syahroni, daftar dosen SiTI memuat Yusriel, baris perbandingan Kaprodi), `03-direktori-dosen.md` (total 15 dosen, distribusi BD 4 / SiTI 7 / TI 4 (termasuk Devi Septiani & Mamba'us Sa'adah), profil 1, 11, dan profil baru 15), `04-penelitian.md` & `05-pengabdian.md` (prodi Syahroni → Sistem dan Teknologi Informasi), `11-struktur-website.md`, `12-kontak-tautan.md`, `README.md` (versi acuan 2026.29, 15 dosen).
+- **`README.md`**: badge versi & cache Service Worker → **2026.29**, jumlah dosen → 15.
+- **`service-worker.js`**: bump cache `fsti-uwg-cache-v2026.28` → **`fsti-uwg-cache-v2026.29`**.
+- **`e2e/`**: mock cache pada `scenario-4-offline-assetguard.js` serta referensi versi pada `runner.js`, `BAB3-RINGKASAN-METRIK.md`, dan `LAPORAN-E2E-QA-FSTI-UWG.md` diselaraskan ke `v2026.29`.
+
+#### Penamaan Program Studi
+- Seluruh singkatan prodi **SISTEKIN** diganti menjadi **SiTI** (Sistem dan Teknologi Informasi) di halaman (badge Kaprodi SiTI di `tentang.html`, judul kartu Buku KPT SiTI, teks prodi), `js/dosen-data.js` (homebase & jabatan dosen), `data/biodata-dosen.csv`, `referensi-data/`, dan `README.md`; nama panjang resmi tetap "Sistem dan Teknologi Informasi". Nilai kode internal `prodi: "STEI"` pada `dosen-data.js` dan tombol filter direktori tidak diubah.
+
+#### Catatan Sumber Data
+- Penetapan Kaprodi SiTI mengacu pada dokumen resmi: `Program Kerja SiTI TA 2026/2027`, `Buku KPT STI Final Update v2` (ST 025/PTS.030.H9.FSTI/ST/VIII/2026), `Daftar Dosen Homebase SISTEKIN.xlsx`, dan instrumen akreditasi S1 Sistem dan Teknologi Informasi (5 dosen homebase: Syahroni, Rangga, Yusriel Ardian, Ismail Akbar, Affi Nizar).
+- Gelar S2 Yusriel Ardian (M.Kom., Sekolah Tinggi Teknik Surabaya, 2012) dikonfirmasi dari dokumen ijazah.
+- Devi Septiani dan Mamba'us Sa'adah tetap tercatat pada `js/dosen-data.js` dan direktori dosen (dosen non-homebase/kontrak), namun tidak lagi ditampilkan pada halaman prodi SiTI.
+- Catatan untuk peninjauan lanjutan (belum diubah): PDDikti Gasal 2026 mencatat Leo Hutri Wicaksono (0717088906) pada prodi SiTI dan belum memuat Syahroni; dibutuhkan verifikasi kepegawaian.
+
+#### Diverifikasi
+- `node --check js/dosen-data.js` — valid; 15 entri dosen, total 725 karya (tidak berubah).
+- Total dosen konsisten di `index.html` (15), `tentang.html` (15), `direktori-dosen.html` (dihitung otomatis), `data/biodata-dosen.csv` (15 baris), dan `referensi-data`.
+
 ### [2026-07-23] - Pembaruan README Mengikuti Kondisi Web Terbaru
 
 #### Diubah

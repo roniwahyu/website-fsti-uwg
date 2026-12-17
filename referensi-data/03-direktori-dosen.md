@@ -1,32 +1,33 @@
 # 03 — Direktori Dosen & Peneliti FSTI UWG Malang
 
-> Total dosen tercatat: **14**  
+> Total dosen tercatat: **15**  
 > Sumber: `js/dosen-data.js`
 
 ## Daftar Ringkas
 
 | ID | Nama | Prodi | Jabatan | Jabfung | Email |
 |---:|------|-------|---------|---------|-------|
-| 1 | Ahmad Fairuzabadi, S.Kom., M.Kom. | Bisnis Digital | Ketua Program Studi S1 Bisnis Digital; merangkap Kaprodi S1 Sistem dan Teknologi Informasi (SISTEKIN) | Lektor | fairuz@widyagama.ac.id |
+| 1 | Ahmad Fairuzabadi, S.Kom., M.Kom. | Bisnis Digital | Ketua Program Studi S1 Bisnis Digital (Kaprodi) | Lektor | fairuz@widyagama.ac.id |
 | 2 | Niken Paramita, S.S., M.Pd. | Bisnis Digital | Dosen S1 Bisnis Digital (FSTI) | Lektor | niken@widyagama.ac.id |
 | 3 | Shaifany Fatriana Kadir, S.Kom., M.Kom. | Bisnis Digital | Dosen S1 Bisnis Digital (FSTI) | - | shaifanyfk@widyagama.ac.id |
 | 4 | Dra. Wiwin Purnomowati, M.Si. | Bisnis Digital | Dosen S1 Bisnis Digital (FSTI) | Lektor | wiwin.purnomowati@widyagama.ac.id |
-| 5 | Rangga Pahlevi Putra, S.Pd., M.T. | Sistem dan Teknologi Informasi | Dosen S1 SISTEKIN (FSTI) | Lektor | rangga@widyagama.ac.id |
-| 6 | Ismail Akbar, S.Kom., M.Kom. | Sistem dan Teknologi Informasi | Dosen S1 SISTEKIN (FSTI) | - | ismailakbar@widyagama.ac.id |
-| 7 | Affi Nizar Suksmawati, S.Kom., M.Cs. | Sistem dan Teknologi Informasi | Dosen S1 SISTEKIN (FSTI) | - | affi.nizar@widyagama.ac.id |
-| 8 | Devi Septiani, S.Kom., M.Kom. | Sistem dan Teknologi Informasi | Dosen S1 SISTEKIN (FSTI) | - | deviseptiani569@gmail.com |
-| 9 | Mamba'us Sa'adah, S.ST., M.T. | Sistem dan Teknologi Informasi | Dosen S1 SISTEKIN (FSTI) | - | mambaus.saadah@widyagama.ac.id |
+| 5 | Rangga Pahlevi Putra, S.Pd., M.T. | Sistem dan Teknologi Informasi | Dosen S1 SiTI (FSTI) | Lektor | rangga@widyagama.ac.id |
+| 6 | Ismail Akbar, S.Kom., M.Kom. | Sistem dan Teknologi Informasi | Dosen S1 SiTI (FSTI) | - | ismailakbar@widyagama.ac.id |
+| 7 | Affi Nizar Suksmawati, S.Kom., M.Cs. | Sistem dan Teknologi Informasi | Dosen S1 SiTI (FSTI) | - | affi.nizar@widyagama.ac.id |
+| 8 | Devi Septiani, S.Kom., M.Kom. | Sistem dan Teknologi Informasi | Dosen S1 SiTI (FSTI) | - | deviseptiani569@gmail.com |
+| 9 | Mamba'us Sa'adah, S.ST., M.T. | Sistem dan Teknologi Informasi | Dosen S1 SiTI (FSTI) | - | mambaus.saadah@widyagama.ac.id |
 | 10 | Aviv Yuniar Rahman, S.T., M.T., Ph.D. | Teknik Informatika | Ketua Program Studi S1 Teknik Informatika (Kaprodi) | Lektor | aviv@widyagama.ac.id |
-| 11 | Syahroni Wahyu Iriananda, S.Kom., M.T. | Teknik Informatika | Dosen S1 Teknik Informatika (FSTI) | Lektor | syahroni@widyagama.ac.id |
+| 11 | Syahroni Wahyu Iriananda, S.Kom., M.T. | Sistem dan Teknologi Informasi | Ketua Program Studi S1 Sistem dan Teknologi Informasi (Kaprodi SiTI) | Lektor | syahroni@widyagama.ac.id |
 | 12 | Firman Nurdiyansyah, S.Kom., M.M. | Teknik Informatika | Dosen S1 Teknik Informatika (FSTI) | Lektor | firmannurdiyansyah7@gmail.com |
 | 13 | Fitri Marisa, S.Kom., M.Pd., Ph.D. | Teknik Informatika | Dekan Fakultas Sains dan Teknologi Informasi (FSTI) UWG | Lektor Kepala | fitrimarisa@widyagama.ac.id |
 | 14 | Dr. Istiadi, S.T., M.T. | Teknik Informatika | Dosen S1 Teknik Informatika (FSTI) | Lektor Kepala | istiadi@widyagama.ac.id |
+| 15 | Yusriel Ardian, S.Kom., M.Kom. | Sistem dan Teknologi Informasi | Dosen S1 SiTI (FSTI) | Lektor | — |
 
 ## Distribusi per Program Studi
 
 - **Bisnis Digital**: 4 dosen
-- **Sistem dan Teknologi Informasi**: 5 dosen
-- **Teknik Informatika**: 5 dosen
+- **Sistem dan Teknologi Informasi**: 7 dosen
+- **Teknik Informatika**: 4 dosen
 
 ---
 
@@ -44,9 +45,9 @@
 | NDP | 2022180 |
 | NIDN | 0728059302 |
 | NUPTK | 7860771672130272 |
-| Jabatan | Ketua Program Studi S1 Bisnis Digital; merangkap Kaprodi S1 Sistem dan Teknologi Informasi (SISTEKIN) |
+| Jabatan | Ketua Program Studi S1 Bisnis Digital (Kaprodi) |
 | Jabatan Fungsional | Lektor |
-| Peran | Kaprodi BD & SISTEKIN, Dosen |
+| Peran | Kaprodi BD, Dosen |
 | Pendidikan | S2: M.Kom. - Magister Komputer - Universitas Brawijaya (2021); S1: S.Kom. - Sarjana Komputer - Universitas Widya Gama (2017) |
 | Keahlian | Human Computer Interaction (HCI) |
 | Email | fairuz@widyagama.ac.id |
@@ -288,11 +289,11 @@
 | Nama | Rangga Pahlevi Putra, S.Pd., M.T. |
 | Kode Prodi | STEI |
 | Prodi | Sistem dan Teknologi Informasi |
-| Homebase | S1 - Sistem dan Teknologi Informasi (SISTEKIN) |
+| Homebase | S1 - Sistem dan Teknologi Informasi (SiTI) |
 | NDP | 2019468 |
 | NIDN | 0710119104 |
 | NUPTK | 8442769670130390 |
-| Jabatan | Dosen S1 SISTEKIN (FSTI) |
+| Jabatan | Dosen S1 SiTI (FSTI) |
 | Jabatan Fungsional | Lektor |
 | Peran | Dosen |
 | Pendidikan | S2: M.T. - Magister Teknik - Universitas Brawijaya (2018); S1: S.Pd. - Sarjana Pendidikan - Universitas Negeri Malang (2013) |
@@ -374,11 +375,11 @@
 | Nama | Ismail Akbar, S.Kom., M.Kom. |
 | Kode Prodi | STEI |
 | Prodi | Sistem dan Teknologi Informasi |
-| Homebase | S1 - Sistem dan Teknologi Informasi (SISTEKIN) |
+| Homebase | S1 - Sistem dan Teknologi Informasi (SiTI) |
 | NDP | 2025497 |
 | NIDN | - |
 | NUPTK | 1743774675130282 |
-| Jabatan | Dosen S1 SISTEKIN (FSTI) |
+| Jabatan | Dosen S1 SiTI (FSTI) |
 | Jabatan Fungsional | - |
 | Peran | Dosen |
 | Pendidikan | S2: M.Kom. - Magister Komputer - Universitas Islam Negeri Maulana Malik Ibrahim Malang (2023); S1: S.Kom. - Sarjana Komputer - Universitas Widya Gama (2018) |
@@ -436,11 +437,11 @@
 | Nama | Affi Nizar Suksmawati, S.Kom., M.Cs. |
 | Kode Prodi | STEI |
 | Prodi | Sistem dan Teknologi Informasi |
-| Homebase | S1 - Sistem dan Teknologi Informasi (SISTEKIN) |
+| Homebase | S1 - Sistem dan Teknologi Informasi (SiTI) |
 | NDP | 2023493 |
 | NIDN | 9907160799 |
 | NUPTK | 6057774675230200 |
-| Jabatan | Dosen S1 SISTEKIN (FSTI) |
+| Jabatan | Dosen S1 SiTI (FSTI) |
 | Jabatan Fungsional | - |
 | Peran | Dosen |
 | Pendidikan | S2: M.Cs. - Master of Computer Science - Universitas Gadjah Mada (2022); S1: S.Kom. - Sarjana Komputer - Universitas Widya Gama (2019) |
@@ -490,11 +491,11 @@
 | Nama | Devi Septiani, S.Kom., M.Kom. |
 | Kode Prodi | STEI |
 | Prodi | Sistem dan Teknologi Informasi |
-| Homebase | S1 - Sistem dan Teknologi Informasi (SISTEKIN) |
+| Homebase | S1 - Sistem dan Teknologi Informasi (SiTI) |
 | NDP | 2026599 |
 | NIDN | - |
 | NUPTK | - |
-| Jabatan | Dosen S1 SISTEKIN (FSTI) |
+| Jabatan | Dosen S1 SiTI (FSTI) |
 | Jabatan Fungsional | - |
 | Peran | Dosen |
 | Pendidikan | S3: (Tugas Belajar) Sistem Informasi - Institut Teknologi Sepuluh Nopember; S2: M.Kom. - Magister Sistem Informasi - Universitas Brawijaya (2023); S1: S.Kom. - Sarjana Sistem Informasi - Universitas Brawijaya (2020) |
@@ -527,11 +528,11 @@
 | Nama | Mamba'us Sa'adah, S.ST., M.T. |
 | Kode Prodi | STEI |
 | Prodi | Sistem dan Teknologi Informasi |
-| Homebase | S1 - Sistem dan Teknologi Informasi (SISTEKIN) |
+| Homebase | S1 - Sistem dan Teknologi Informasi (SiTI) |
 | NDP | 20265101 |
 | NIDN | - |
 | NUPTK | - |
-| Jabatan | Dosen S1 SISTEKIN (FSTI) |
+| Jabatan | Dosen S1 SiTI (FSTI) |
 | Jabatan Fungsional | - |
 | Peran | Dosen |
 | Pendidikan | S2: M.T. - Magister Teknik Elektro - Institut Teknologi Sepuluh Nopember (ITS) Surabaya (2019); S1: D4 - Teknik Telekomunikasi - Politeknik Elektronika Negeri Surabaya (PENS) (2015) |
@@ -739,15 +740,15 @@
 |-------|-------|
 | ID | 11 |
 | Nama | Syahroni Wahyu Iriananda, S.Kom., M.T. |
-| Kode Prodi | TI |
-| Prodi | Teknik Informatika |
-| Homebase | S1 - Teknik Informatika |
+| Kode Prodi | STEI |
+| Prodi | Sistem dan Teknologi Informasi |
+| Homebase | S1 - Sistem dan Teknologi Informasi (SiTI) |
 | NDP | 2016458 |
 | NIDN | 0725108202 |
 | NUPTK | 9357760661130160 |
-| Jabatan | Dosen S1 Teknik Informatika (FSTI) |
+| Jabatan | Ketua Program Studi S1 Sistem dan Teknologi Informasi (Kaprodi SiTI) |
 | Jabatan Fungsional | Lektor |
-| Peran | Dosen |
+| Peran | Kaprodi SiTI, Dosen |
 | Pendidikan | S2: M.T. - Magister Teknik - Universitas Brawijaya (2018); S1: S.Kom. - Sarjana Komputer - STMIK PPKIA Pradnya Paramita (2005) |
 | Keahlian | Artificial Intelligence, Text Mining, Decision Support System, Data Science |
 | Email | syahroni@widyagama.ac.id |
@@ -1298,3 +1299,40 @@
 | 2003 | Penelitian | WEB Browser dengan perilaku pengaksesan yang dapat dikonfigurasi, | Google Scholar | [buka](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=fh1GHqgAAAAJ&cstart=100&pagesize=100&citation_for_view=fh1GHqgAAAAJ:u-x6o8ySG0sC) |
 
 ---
+
+
+---
+
+### 15. Yusriel Ardian, S.Kom., M.Kom.
+
+| Field | Nilai |
+|-------|-------|
+| ID | 15 |
+| Nama | Yusriel Ardian, S.Kom., M.Kom. |
+| Kode Prodi | STEI |
+| Prodi | Sistem dan Teknologi Informasi |
+| Homebase | S1 - Sistem dan Teknologi Informasi (SiTI) |
+| NDP | — |
+| NIDN | 0713107503 |
+| NUPTK | 3345753654131093 |
+| Jabatan | Dosen S1 SiTI (FSTI) |
+| Jabatan Fungsional | Lektor |
+| Peran | Dosen |
+| Pendidikan | S2: M.Kom. - Magister Komputer - Sekolah Tinggi Teknik Surabaya (2012) |
+| Keahlian | Computer Network, Image Processing, Information Technology |
+| Email | — |
+| Foto | — (tampil inisial "YA" di direktori) |
+| Google Scholar | — |
+| ORCID | — |
+| SINTA | https://sinta.kemdiktisaintek.go.id/authors/profile/163987 |
+| Scopus | — |
+| Garuda | — |
+| ResearchGate | — |
+| Jumlah karya | 0 |
+| — Penelitian | 0 |
+| — Pengabdian | 0 |
+
+**Tags keahlian:** Computer Network, Image Processing, Information Technology
+
+
+*Belum ada entri karya di data website.*

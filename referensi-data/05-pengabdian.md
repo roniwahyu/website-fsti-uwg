@@ -10,7 +10,7 @@
 |-------|-------|------------------:|
 | Aviv Yuniar Rahman, S.T., M.T., Ph.D. | Teknik Informatika | 18 |
 | Niken Paramita, S.S., M.Pd. | Bisnis Digital | 15 |
-| Syahroni Wahyu Iriananda, S.Kom., M.T. | Teknik Informatika | 12 |
+| Syahroni Wahyu Iriananda, S.Kom., M.T. | Sistem dan Teknologi Informasi | 12 |
 | Rangga Pahlevi Putra, S.Pd., M.T. | Sistem dan Teknologi Informasi | 11 |
 | Firman Nurdiyansyah, S.Kom., M.M. | Teknik Informatika | 10 |
 | Ismail Akbar, S.Kom., M.Kom. | Sistem dan Teknologi Informasi | 8 |
