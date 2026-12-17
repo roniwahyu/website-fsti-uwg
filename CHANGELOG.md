@@ -4,6 +4,18 @@ Semua catatan revisi, perbaikan, dan pemeliharaan website dicatat secara ringkas
 
 ---
 
+### [2026-12-17] - Perbarui Foto Kaprodi SiTI & Build Ulang Tailwind CSS
+
+#### Diubah
+- **`assets/images/dosen/syahroni-wahyu.webp`**: foto **Syahroni Wahyu Iriananda, S.Kom., M.T.** (Kaprodi S1 Sistem dan Teknologi Informasi) diperbarui dari foto resmi terbaru (sumber `assets/images/dosen/syahroni.jpg` dari unggahan repositori, dipotong persegi 800×800 dengan fokus atas agar posisi kepala tetap proporsional, format WebP kualitas 86, 46 KB). Nama berkas tetap `syahroni-wahyu.webp` sehingga rujukan di `js/dosen-data.js`, `tentang.html`, `prodi/sistem-teknologi-informasi.html`, dan `referensi-data/03-direktori-dosen.md` tidak berubah.
+- **`css/tailwind.css`**: build ulang (`npm run build:css`) dari `tailwind.config.js` — kelas yang benar-benar dipakai halaman (`hidden`, `md:grid-cols-3`, `sm:col-span-2`, `lg:grid-cols-3/4`, `truncate`, `line-clamp-2`, `aspect-[16/10]`, `overflow-y-auto`, `max-h-[92vh]`, dll.) ter-generate, kelas mati dibersihkan (37,7 KB → 37,4 KB, 626 → 624 selektor).
+- **`service-worker.js`**: bump cache `fsti-uwg-cache-v2026.30` → **`fsti-uwg-cache-v2026.31`** agar foto baru langsung terambil oleh klien PWA.
+- **`README.md`**: badge versi & catatan cache → **2026.31**; `referensi-data/README.md` & `referensi-data/11-struktur-website.md` (versi acuan 2026.31); `e2e/scenario-4-offline-assetguard.js` (mock cache `fsti-uwg-cache-v2026.31`), `e2e/runner.js`, `e2e/BAB3-RINGKASAN-METRIK.md`, `e2e/LAPORAN-E2E-QA-FSTI-UWG.md` diselaraskan ke `v2026.31`.
+- **`e2e/`**: `node e2e/runner.js` dijalankan ulang — 52/52 PASS (0 FAIL, 0 WARN), laporan Markdown/JSON/CSV diperbarui.
+- Berkas unggahan mentah `assets/images/dosen/syahroni.jpg` dan `assets/images/dosen/yusril.jpg` tidak disertakan ke dalam repo karena situs hanya memuat foto berformat `.webp` (tidak ada halaman/JS yang merujuk `.jpg`), sehingga 67 aset visual tetap sesuai README.
+
+---
+
 ### [2026-12-17] - Penyesuaian Data Pimpinan Program Studi & Dosen (SiTI, TI, BD)
 
 #### Diubah

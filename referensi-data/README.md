@@ -5,7 +5,7 @@
 
 **Sumber:** repositori `website-fsti-uwg` (static PWA)  
 **Tanggal ekstraksi:** 2026-07-22  
-**Versi website acuan:** 2026.30 (lihat README & CHANGELOG proyek)
+**Versi website acuan:** 2026.31 (lihat README & CHANGELOG proyek)
 
 ---
 
