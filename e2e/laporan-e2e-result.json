@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "2026-12-17T08:10:16.112Z",
-    "total": 52,
-    "pass": 52,
+    "date": "2026-12-17T10:30:27.653Z",
+    "total": 65,
+    "pass": 65,
     "fail": 0,
     "warn": 0,
     "passRate": "100.00"
@@ -15,78 +15,78 @@
           "scenario": "UI/UX & Responsivitas Visual",
           "testName": "Viewport 320px - No Overflow",
           "status": "PASS",
-          "details": "Elements checked: 470, Overflow: NONE. grid-cols-1 ditemukan (mobile base): YES; grid-cols-2 pada breakpoint tablet ditemukan: YES; grid-cols-3 pada breakpoint desktop ditemukan: YES; overflow-x-hidden pada body (anti overflow global): YES | preventRule: true",
-          "timestamp": "2026-12-17T08:10:07.130Z"
+          "details": "Elements checked: 475, Overflow: NONE. grid-cols-1 ditemukan (mobile base): YES; grid-cols-2 pada breakpoint tablet ditemukan: YES; grid-cols-3 pada breakpoint desktop ditemukan: YES; overflow-x-hidden pada body (anti overflow global): YES | preventRule: true",
+          "timestamp": "2026-12-17T10:30:18.562Z"
         },
         {
           "scenario": "UI/UX & Responsivitas Visual",
           "testName": "Viewport 480px - No Overflow",
           "status": "PASS",
-          "details": "Elements checked: 470, Overflow: NONE. grid-cols-1 ditemukan (mobile base): YES; grid-cols-2 pada breakpoint tablet ditemukan: YES; grid-cols-3 pada breakpoint desktop ditemukan: YES; overflow-x-hidden pada body (anti overflow global): YES | preventRule: true",
-          "timestamp": "2026-12-17T08:10:07.229Z"
+          "details": "Elements checked: 475, Overflow: NONE. grid-cols-1 ditemukan (mobile base): YES; grid-cols-2 pada breakpoint tablet ditemukan: YES; grid-cols-3 pada breakpoint desktop ditemukan: YES; overflow-x-hidden pada body (anti overflow global): YES | preventRule: true",
+          "timestamp": "2026-12-17T10:30:18.660Z"
         },
         {
           "scenario": "UI/UX & Responsivitas Visual",
           "testName": "Viewport 768px - No Overflow",
           "status": "PASS",
-          "details": "Elements checked: 470, Overflow: NONE. grid-cols-1 ditemukan (mobile base): YES; grid-cols-2 pada breakpoint tablet ditemukan: YES; grid-cols-3 pada breakpoint desktop ditemukan: YES; overflow-x-hidden pada body (anti overflow global): YES | preventRule: true",
-          "timestamp": "2026-12-17T08:10:07.340Z"
+          "details": "Elements checked: 475, Overflow: NONE. grid-cols-1 ditemukan (mobile base): YES; grid-cols-2 pada breakpoint tablet ditemukan: YES; grid-cols-3 pada breakpoint desktop ditemukan: YES; overflow-x-hidden pada body (anti overflow global): YES | preventRule: true",
+          "timestamp": "2026-12-17T10:30:18.767Z"
         },
         {
           "scenario": "UI/UX & Responsivitas Visual",
           "testName": "Viewport 1024px - No Overflow",
           "status": "PASS",
-          "details": "Elements checked: 470, Overflow: NONE. grid-cols-1 ditemukan (mobile base): YES; grid-cols-2 pada breakpoint tablet ditemukan: YES; grid-cols-3 pada breakpoint desktop ditemukan: YES; overflow-x-hidden pada body (anti overflow global): YES | preventRule: true",
-          "timestamp": "2026-12-17T08:10:07.416Z"
+          "details": "Elements checked: 475, Overflow: NONE. grid-cols-1 ditemukan (mobile base): YES; grid-cols-2 pada breakpoint tablet ditemukan: YES; grid-cols-3 pada breakpoint desktop ditemukan: YES; overflow-x-hidden pada body (anti overflow global): YES | preventRule: true",
+          "timestamp": "2026-12-17T10:30:18.835Z"
         },
         {
           "scenario": "UI/UX & Responsivitas Visual",
           "testName": "Viewport 1280px - No Overflow",
           "status": "PASS",
-          "details": "Elements checked: 470, Overflow: NONE. grid-cols-1 ditemukan (mobile base): YES; grid-cols-2 pada breakpoint tablet ditemukan: YES; grid-cols-3 pada breakpoint desktop ditemukan: YES; overflow-x-hidden pada body (anti overflow global): YES | preventRule: true",
-          "timestamp": "2026-12-17T08:10:07.483Z"
+          "details": "Elements checked: 475, Overflow: NONE. grid-cols-1 ditemukan (mobile base): YES; grid-cols-2 pada breakpoint tablet ditemukan: YES; grid-cols-3 pada breakpoint desktop ditemukan: YES; overflow-x-hidden pada body (anti overflow global): YES | preventRule: true",
+          "timestamp": "2026-12-17T10:30:18.901Z"
         },
         {
           "scenario": "UI/UX & Responsivitas Visual",
           "testName": "Viewport 1440px - No Overflow",
           "status": "PASS",
-          "details": "Elements checked: 470, Overflow: NONE. grid-cols-1 ditemukan (mobile base): YES; grid-cols-2 pada breakpoint tablet ditemukan: YES; grid-cols-3 pada breakpoint desktop ditemukan: YES; overflow-x-hidden pada body (anti overflow global): YES | preventRule: true",
-          "timestamp": "2026-12-17T08:10:07.546Z"
+          "details": "Elements checked: 475, Overflow: NONE. grid-cols-1 ditemukan (mobile base): YES; grid-cols-2 pada breakpoint tablet ditemukan: YES; grid-cols-3 pada breakpoint desktop ditemukan: YES; overflow-x-hidden pada body (anti overflow global): YES | preventRule: true",
+          "timestamp": "2026-12-17T10:30:18.949Z"
         },
         {
           "scenario": "UI/UX & Responsivitas Visual",
           "testName": "Tailwind Grid Adaptasi 1→2→3",
           "status": "PASS",
           "details": "grid-cols-1 ditemukan (mobile base): YES | grid-cols-2 pada breakpoint tablet ditemukan: YES | grid-cols-3 pada breakpoint desktop ditemukan: YES | overflow-x-hidden pada body (anti overflow global): YES | overflowPreventRule=true",
-          "timestamp": "2026-12-17T08:10:07.546Z"
+          "timestamp": "2026-12-17T10:30:18.949Z"
         },
         {
           "scenario": "UI/UX & Responsivitas Visual",
           "testName": "Hover Premium Statis - No translateY / No Shadow",
           "status": "PASS",
           "details": "hasTranslateY=false, hasShadowOnHover=false, programHoverBlockFound=true, dosenHoverBlockFound=true",
-          "timestamp": "2026-12-17T08:10:07.547Z"
+          "timestamp": "2026-12-17T10:30:18.949Z"
         },
         {
           "scenario": "UI/UX & Responsivitas Visual",
           "testName": "Simulasi Event Hover JSDOM - Transform Tidak Berubah",
           "status": "PASS",
           "details": "before=, after=",
-          "timestamp": "2026-12-17T08:10:07.645Z"
+          "timestamp": "2026-12-17T10:30:19.032Z"
         },
         {
           "scenario": "UI/UX & Responsivitas Visual",
           "testName": "CTA Active Transform scale-[0.98]",
           "status": "PASS",
           "details": "ctaClassFound=true, scaleRuleFound=true, occurrences=9",
-          "timestamp": "2026-12-17T08:10:07.646Z"
+          "timestamp": "2026-12-17T10:30:19.039Z"
         },
         {
           "scenario": "UI/UX & Responsivitas Visual",
           "testName": "Simulasi Active CTA - Tactile Response",
           "status": "PASS",
           "details": "CTA text=Kenali Lebih Dekat, activeRulePresent=true, activeBlocksSnippet=\n    background-color: #b85f00 !important;\n    border-color: #b85f00 !important;\n    color: #fff !important;\n \n    backg",
-          "timestamp": "2026-12-17T08:10:07.706Z"
+          "timestamp": "2026-12-17T10:30:19.097Z"
         }
       ]
     },
@@ -98,70 +98,70 @@
           "testName": "Navigasi direktori-dosen.html & Render Grid",
           "status": "PASS",
           "details": "Grid cards rendered: 15, count text: Menampilkan 15 dari 15 dosen",
-          "timestamp": "2026-12-17T08:10:09.184Z"
+          "timestamp": "2026-12-17T10:30:20.534Z"
         },
         {
           "scenario": "Navigasi Riwayat - Proteksi Modal",
           "testName": "Simulasi Klik Buka Modal Profil Detail",
           "status": "PASS",
           "details": "visible=true, aria-hidden=false, bodyOverflowHidden=true, openClass=true",
-          "timestamp": "2026-12-17T08:10:09.998Z"
+          "timestamp": "2026-12-17T10:30:21.303Z"
         },
         {
           "scenario": "Navigasi Riwayat - Proteksi Modal",
           "testName": "Verifikasi Focus Trap (fokus di dalam modal)",
           "status": "PASS",
           "details": "activeElement=BUTTON#dosen-modal-close, focusInsideModal=true, focusIsClose=true",
-          "timestamp": "2026-12-17T08:10:09.999Z"
+          "timestamp": "2026-12-17T10:30:21.303Z"
         },
         {
           "scenario": "Navigasi Riwayat - Proteksi Modal",
           "testName": "Verifikasi aria-hidden pada modal & background",
           "status": "PASS",
           "details": "modal aria-hidden=false, mainContent exists=true, logicFound=true",
-          "timestamp": "2026-12-17T08:10:09.999Z"
+          "timestamp": "2026-12-17T10:30:21.303Z"
         },
         {
           "scenario": "Navigasi Riwayat - Proteksi Modal",
           "testName": "A11y Modal - role=dialog, aria-modal=true, labelledby",
           "status": "PASS",
           "details": "roleDialog=true, ariaModal=true, labelledBy=true",
-          "timestamp": "2026-12-17T08:10:09.999Z"
+          "timestamp": "2026-12-17T10:30:21.304Z"
         },
         {
           "scenario": "Navigasi Riwayat - Proteksi Modal",
           "testName": "Simulasi PopState (Back Button) - Modal Menutup Tanpa Reload",
           "status": "PASS",
           "details": "historyPushed=true, closedAfterPop=true, reload=false, urlBefore=http://localhost/direktori-dosen.html, urlAfter=http://localhost/direktori-dosen.html",
-          "timestamp": "2026-12-17T08:10:10.505Z"
+          "timestamp": "2026-12-17T10:30:21.807Z"
         },
         {
           "scenario": "Navigasi Riwayat - Proteksi Modal",
           "testName": "Transisi Halus Modal (opacity .25s + scale)",
           "status": "PASS",
           "details": "smoothTransitionFound=true",
-          "timestamp": "2026-12-17T08:10:10.505Z"
+          "timestamp": "2026-12-17T10:30:21.808Z"
         },
         {
           "scenario": "Navigasi Riwayat - Proteksi Modal",
           "testName": "Static Check - history.pushState untuk Modal",
           "status": "PASS",
           "details": "pushStateFound=true",
-          "timestamp": "2026-12-17T08:10:10.505Z"
+          "timestamp": "2026-12-17T10:30:21.808Z"
         },
         {
           "scenario": "Navigasi Riwayat - Proteksi Modal",
           "testName": "Static Check - popstate listener untuk Back",
           "status": "PASS",
           "details": "popstateListener=true",
-          "timestamp": "2026-12-17T08:10:10.505Z"
+          "timestamp": "2026-12-17T10:30:21.808Z"
         },
         {
           "scenario": "Navigasi Riwayat - Proteksi Modal",
           "testName": "Static Check - history.back() menutup modal",
           "status": "PASS",
           "details": "backHandling=true",
-          "timestamp": "2026-12-17T08:10:10.506Z"
+          "timestamp": "2026-12-17T10:30:21.808Z"
         }
       ]
     },
@@ -173,91 +173,91 @@
           "testName": "Statistik Otomatis - Total Entri Penelitian",
           "status": "PASS",
           "details": "entri=617, dosen=12, tahun=2003 – 2026",
-          "timestamp": "2026-12-17T08:10:11.876Z"
+          "timestamp": "2026-12-17T10:30:23.145Z"
         },
         {
           "scenario": "Statistika & Agregasi Data",
           "testName": "Render Awal Tabel Agregat",
           "status": "PASS",
           "details": "rows=60, countText=Menampilkan 60 dari 617 entri penelitian dari seluruh dosen FSTI.",
-          "timestamp": "2026-12-17T08:10:11.876Z"
+          "timestamp": "2026-12-17T10:30:23.146Z"
         },
         {
           "scenario": "Statistika & Agregasi Data",
           "testName": "In-Memory Filter Dropdown Dosen - Instant Filtering",
           "status": "PASS",
-          "details": "selected=Affi Nizar Suksmawati, S.Kom., M.Cs., before=60, after=14, countText=Menampilkan 14 dari 14 entri penelitian oleh Affi Nizar Suksmawati, S.Kom., M.Cs.., allContain=true",
-          "timestamp": "2026-12-17T08:10:12.338Z"
+          "details": "selected=Affi Nizar Suksmawati, S.Kom., M.Cs., before=60, after=14, countText=Menampilkan 14 dari 14 entri penelitian oleh Affi Nizar Suksmawati, S.Kom., M.Cs., allContain=true",
+          "timestamp": "2026-12-17T10:30:23.578Z"
         },
         {
           "scenario": "Statistika & Agregasi Data",
           "testName": "Sorting Default Tahun Terbaru → Terlama",
           "status": "PASS",
           "details": "first5=2026,2026,2026,2026,2026, isDesc=true",
-          "timestamp": "2026-12-17T08:10:13.104Z"
+          "timestamp": "2026-12-17T10:30:24.302Z"
         },
         {
           "scenario": "Statistika & Agregasi Data",
           "testName": "Sorting Toggle Tahun Terlama → Terbaru (asc)",
           "status": "PASS",
           "details": "first5=2003,2008,2010,2010,2010, isAsc=true",
-          "timestamp": "2026-12-17T08:10:13.689Z"
+          "timestamp": "2026-12-17T10:30:24.828Z"
         },
         {
           "scenario": "Statistika & Agregasi Data",
           "testName": "Sorting Validasi Presisi Terbaru→Terlama (desc)",
           "status": "PASS",
           "details": "first5=2026,2026,2026,2026,2026, isDesc=true",
-          "timestamp": "2026-12-17T08:10:14.273Z"
+          "timestamp": "2026-12-17T10:30:25.338Z"
         },
         {
           "scenario": "Statistika & Agregasi Data",
           "testName": "A11y aria-sort pada Header Tahun",
           "status": "PASS",
           "details": "aria-sort=descending",
-          "timestamp": "2026-12-17T08:10:14.274Z"
+          "timestamp": "2026-12-17T10:30:25.338Z"
         },
         {
           "scenario": "Statistika & Agregasi Data",
           "testName": "Klik Salin Sitasi - Toast Notification Muncul",
           "status": "PASS",
           "details": "toastExists=true, visible=true, text=Tersalin ke clipboard",
-          "timestamp": "2026-12-17T08:10:14.783Z"
+          "timestamp": "2026-12-17T10:30:25.848Z"
         },
         {
           "scenario": "Statistika & Agregasi Data",
           "testName": "Feedback Visual Salin - Icon Check & Class fsti-copy-ok",
           "status": "PASS",
           "details": "hasCheck=true, innerHTML=<i data-lucide=\"check\" class=\"w-4 h-4\"></i>",
-          "timestamp": "2026-12-17T08:10:14.784Z"
+          "timestamp": "2026-12-17T10:30:25.848Z"
         },
         {
           "scenario": "Statistika & Agregasi Data",
           "testName": "Static Check - In-Memory Filter Engine",
           "status": "PASS",
           "details": "filterLogic=true",
-          "timestamp": "2026-12-17T08:10:14.784Z"
+          "timestamp": "2026-12-17T10:30:25.848Z"
         },
         {
           "scenario": "Statistika & Agregasi Data",
           "testName": "Static Check - Sorting Algorithm Tahun",
           "status": "PASS",
           "details": "sorting=true",
-          "timestamp": "2026-12-17T08:10:14.784Z"
+          "timestamp": "2026-12-17T10:30:25.848Z"
         },
         {
           "scenario": "Statistika & Agregasi Data",
           "testName": "Static Check - Salin + Toast Feedback",
           "status": "PASS",
           "details": "copy=true",
-          "timestamp": "2026-12-17T08:10:14.784Z"
+          "timestamp": "2026-12-17T10:30:25.848Z"
         },
         {
           "scenario": "Statistika & Agregasi Data",
           "testName": "Static Check - Search Instant (input event)",
           "status": "PASS",
           "details": "instant=true",
-          "timestamp": "2026-12-17T08:10:14.784Z"
+          "timestamp": "2026-12-17T10:30:25.848Z"
         }
       ]
     },
@@ -269,126 +269,222 @@
           "testName": "Service Worker - CACHE_NAME Exists",
           "status": "PASS",
           "details": "found=true",
-          "timestamp": "2026-12-17T08:10:14.785Z"
+          "timestamp": "2026-12-17T10:30:25.850Z"
         },
         {
           "scenario": "Mode Luring & AssetGuard",
           "testName": "Service Worker - CORE_ASSETS Pre-cache List",
           "status": "PASS",
-          "details": "includes style.css=true, includes index.html=true, total 33 assets",
-          "timestamp": "2026-12-17T08:10:14.785Z"
+          "details": "includes style.css=true, includes index.html=true, total 34 assets",
+          "timestamp": "2026-12-17T10:30:25.850Z"
         },
         {
           "scenario": "Mode Luring & AssetGuard",
           "testName": "Service Worker - Install Event Pre-cache",
           "status": "PASS",
           "details": "install+addAll=true",
-          "timestamp": "2026-12-17T08:10:14.785Z"
+          "timestamp": "2026-12-17T10:30:25.850Z"
         },
         {
           "scenario": "Mode Luring & AssetGuard",
           "testName": "Service Worker - Activate Clean Old Cache",
           "status": "PASS",
           "details": "activate=true",
-          "timestamp": "2026-12-17T08:10:14.785Z"
+          "timestamp": "2026-12-17T10:30:25.850Z"
         },
         {
           "scenario": "Mode Luring & AssetGuard",
           "testName": "Service Worker - Fetch Cache-First Strategy",
           "status": "PASS",
           "details": "fetch=true, cacheFirst=true",
-          "timestamp": "2026-12-17T08:10:14.785Z"
+          "timestamp": "2026-12-17T10:30:25.850Z"
         },
         {
           "scenario": "Mode Luring & AssetGuard",
           "testName": "Service Worker - Offline Fallback HTML",
           "status": "PASS",
           "details": "fallback=true",
-          "timestamp": "2026-12-17T08:10:14.785Z"
+          "timestamp": "2026-12-17T10:30:25.850Z"
         },
         {
           "scenario": "Mode Luring & AssetGuard",
           "testName": "PWA Manifest - Valid & Themecolor",
           "status": "PASS",
           "details": "name=FSTI Universitas Widya Gama Malang, theme=#5B2A7E",
-          "timestamp": "2026-12-17T08:10:14.785Z"
+          "timestamp": "2026-12-17T10:30:25.850Z"
         },
         {
           "scenario": "Mode Luring & AssetGuard",
           "testName": "Simulasi Offline - CacheStorage Load index.html",
           "status": "PASS",
           "details": "cachedResponseExists=true, status=200",
-          "timestamp": "2026-12-17T08:10:14.841Z"
+          "timestamp": "2026-12-17T10:30:25.896Z"
         },
         {
           "scenario": "Mode Luring & AssetGuard",
           "testName": "Service Worker - Agent Dapat Di-Registrasi Saat Online",
           "status": "PASS",
           "details": "registerFn=true, online=false",
-          "timestamp": "2026-12-17T08:10:14.841Z"
+          "timestamp": "2026-12-17T10:30:25.896Z"
         },
         {
           "scenario": "Mode Luring & AssetGuard",
           "testName": "AssetGuard - Guard Loader Element Present",
           "status": "PASS",
           "details": "loader=true",
-          "timestamp": "2026-12-17T08:10:14.842Z"
+          "timestamp": "2026-12-17T10:30:25.896Z"
         },
         {
           "scenario": "Mode Luring & AssetGuard",
           "testName": "AssetGuard - Error Box \"Sistem Tidak Tersedia\"",
           "status": "PASS",
           "details": "errorBox=true",
-          "timestamp": "2026-12-17T08:10:14.842Z"
+          "timestamp": "2026-12-17T10:30:25.896Z"
         },
         {
           "scenario": "Mode Luring & AssetGuard",
           "testName": "AssetGuard - Script Imported",
           "status": "PASS",
           "details": "scriptTag=true",
-          "timestamp": "2026-12-17T08:10:14.842Z"
+          "timestamp": "2026-12-17T10:30:25.896Z"
         },
         {
           "scenario": "Mode Luring & AssetGuard",
           "testName": "AssetGuard - Fail-Closed Logic untuk CSS 404",
           "status": "PASS",
           "details": "logicFound=true",
-          "timestamp": "2026-12-17T08:10:14.842Z"
+          "timestamp": "2026-12-17T10:30:25.896Z"
         },
         {
           "scenario": "Mode Luring & AssetGuard",
           "testName": "AssetGuard - No Path Leak (Fail-Closed Secure)",
           "status": "PASS",
           "details": "pathLeak=false, genericMessage=true",
-          "timestamp": "2026-12-17T08:10:14.843Z"
+          "timestamp": "2026-12-17T10:30:25.896Z"
         },
         {
           "scenario": "Mode Luring & AssetGuard",
           "testName": "Simulasi Blokir style.css 404 - Fail-Closed Triggered",
           "status": "PASS",
           "details": "errorVisible=true, loaderHidden=true, guardOpacity=1, guardDisplay=flex",
-          "timestamp": "2026-12-17T08:10:16.107Z"
+          "timestamp": "2026-12-17T10:30:27.137Z"
         },
         {
           "scenario": "Mode Luring & AssetGuard",
           "testName": "Fail-Closed UI - Pesan \"Sistem Tidak Tersedia\"",
           "status": "PASS",
           "details": "text= Sistem Tidak Tersedia Mohon maaf",
-          "timestamp": "2026-12-17T08:10:16.108Z"
+          "timestamp": "2026-12-17T10:30:27.137Z"
         },
         {
           "scenario": "Mode Luring & AssetGuard",
           "testName": "Fail-Closed - Layar Terkunci (Lock Screen)",
           "status": "PASS",
           "details": "locked=true",
-          "timestamp": "2026-12-17T08:10:16.108Z"
+          "timestamp": "2026-12-17T10:30:27.137Z"
         },
         {
           "scenario": "Mode Luring & AssetGuard",
           "testName": "AssetGuard - Overlay High z-index & Transition",
           "status": "PASS",
           "details": "transition=true, z99999=true",
-          "timestamp": "2026-12-17T08:10:16.108Z"
+          "timestamp": "2026-12-17T10:30:27.137Z"
+        }
+      ]
+    },
+    {
+      "name": "5. Dwibahasa (ID/EN)",
+      "results": [
+        {
+          "scenario": "Dwibahasa (ID/EN)",
+          "testName": "5.1 Mesin i18n.js tersedia",
+          "status": "PASS",
+          "details": "window.FSTI_I18N=true, entri kamus=991",
+          "timestamp": "2026-12-17T10:30:27.218Z"
+        },
+        {
+          "scenario": "Dwibahasa (ID/EN)",
+          "testName": "5.2 Semua 13 halaman memuat i18n.js + sakelar ID/EN",
+          "status": "PASS",
+          "details": "13/13 halaman lengkap",
+          "timestamp": "2026-12-17T10:30:27.220Z"
+        },
+        {
+          "scenario": "Dwibahasa (ID/EN)",
+          "testName": "5.3 Default bahasa = Indonesia",
+          "status": "PASS",
+          "details": "lang=id, nav=\"Beranda | Tentang Kami | Profil Fakultas | — Sejarah\"",
+          "timestamp": "2026-12-17T10:30:27.296Z"
+        },
+        {
+          "scenario": "Dwibahasa (ID/EN)",
+          "testName": "5.4 setLang(en) — navigasi & judul halaman berganti",
+          "status": "PASS",
+          "details": "lang=en, title=\"FSTI UWG Malang - Faculty of Science and Information Technology\", nav=\"Home | About Us | Faculty Profile | — History\"",
+          "timestamp": "2026-12-17T10:30:27.338Z"
+        },
+        {
+          "scenario": "Dwibahasa (ID/EN)",
+          "testName": "5.5 Atribut (placeholder/aria-label/alt/caption) diterjemah",
+          "status": "PASS",
+          "details": "tidak ada sisa atribut berbahasa Indonesia",
+          "timestamp": "2026-12-17T10:30:27.345Z"
+        },
+        {
+          "scenario": "Dwibahasa (ID/EN)",
+          "testName": "5.5b Skip-link & mobile menu berbahasa Inggris",
+          "status": "PASS",
+          "details": "skip=\"Skip to main content\"",
+          "timestamp": "2026-12-17T10:30:27.346Z"
+        },
+        {
+          "scenario": "Dwibahasa (ID/EN)",
+          "testName": "5.6 setLang(id) — teks asli dipulihkan (round-trip)",
+          "status": "PASS",
+          "details": "lang=id, title=\"FSTI UWG Malang - Fakultas Sains dan Teknologi Informasi\"",
+          "timestamp": "2026-12-17T10:30:27.366Z"
+        },
+        {
+          "scenario": "Dwibahasa (ID/EN)",
+          "testName": "5.7 ?lang=en memaksa Inggris & tersimpan di localStorage",
+          "status": "PASS",
+          "details": "lang=en, localStorage=en",
+          "timestamp": "2026-12-17T10:30:27.426Z"
+        },
+        {
+          "scenario": "Dwibahasa (ID/EN)",
+          "testName": "5.7b Pilihan bahasa bertahan lintas halaman (reload)",
+          "status": "PASS",
+          "details": "pmb.html lang=en",
+          "timestamp": "2026-12-17T10:30:27.469Z"
+        },
+        {
+          "scenario": "Dwibahasa (ID/EN)",
+          "testName": "5.8 Service Worker mem-precache js/i18n.js",
+          "status": "PASS",
+          "details": "CORE_ASSETS memuat ./js/i18n.js",
+          "timestamp": "2026-12-17T10:30:27.469Z"
+        },
+        {
+          "scenario": "Dwibahasa (ID/EN)",
+          "testName": "5.8b Cakupan kamus memadai",
+          "status": "PASS",
+          "details": "entri kamus=991 (ambang >= 500)",
+          "timestamp": "2026-12-17T10:30:27.469Z"
+        },
+        {
+          "scenario": "Dwibahasa (ID/EN)",
+          "testName": "5.9 t() + MutationObserver menerjemah teks dinamis",
+          "status": "PASS",
+          "details": "t('Beranda')=\"Home\", t('Menampilkan 15 dari 15 dosen')=\"Showing 15 of 15 lecturers\", t('Lulus 2024')=\"Graduated 2024\", observer=true",
+          "timestamp": "2026-12-17T10:30:27.651Z"
+        },
+        {
+          "scenario": "Dwibahasa (ID/EN)",
+          "testName": "5.10 Skrip lama tetap aman tanpa FSTI_I18N (fallback literal)",
+          "status": "PASS",
+          "details": "util-tabel=true, karya-agregat=true, interpolasiFallback=true",
+          "timestamp": "2026-12-17T10:30:27.651Z"
         }
       ]
     }
@@ -398,365 +494,456 @@
       "scenario": "UI/UX & Responsivitas Visual",
       "testName": "Viewport 320px - No Overflow",
       "status": "PASS",
-      "details": "Elements checked: 470, Overflow: NONE. grid-cols-1 ditemukan (mobile base): YES; grid-cols-2 pada breakpoint tablet ditemukan: YES; grid-cols-3 pada breakpoint desktop ditemukan: YES; overflow-x-hidden pada body (anti overflow global): YES | preventRule: true",
-      "timestamp": "2026-12-17T08:10:07.130Z"
+      "details": "Elements checked: 475, Overflow: NONE. grid-cols-1 ditemukan (mobile base): YES; grid-cols-2 pada breakpoint tablet ditemukan: YES; grid-cols-3 pada breakpoint desktop ditemukan: YES; overflow-x-hidden pada body (anti overflow global): YES | preventRule: true",
+      "timestamp": "2026-12-17T10:30:18.562Z"
     },
     {
       "scenario": "UI/UX & Responsivitas Visual",
       "testName": "Viewport 480px - No Overflow",
       "status": "PASS",
-      "details": "Elements checked: 470, Overflow: NONE. grid-cols-1 ditemukan (mobile base): YES; grid-cols-2 pada breakpoint tablet ditemukan: YES; grid-cols-3 pada breakpoint desktop ditemukan: YES; overflow-x-hidden pada body (anti overflow global): YES | preventRule: true",
-      "timestamp": "2026-12-17T08:10:07.229Z"
+      "details": "Elements checked: 475, Overflow: NONE. grid-cols-1 ditemukan (mobile base): YES; grid-cols-2 pada breakpoint tablet ditemukan: YES; grid-cols-3 pada breakpoint desktop ditemukan: YES; overflow-x-hidden pada body (anti overflow global): YES | preventRule: true",
+      "timestamp": "2026-12-17T10:30:18.660Z"
     },
     {
       "scenario": "UI/UX & Responsivitas Visual",
       "testName": "Viewport 768px - No Overflow",
       "status": "PASS",
-      "details": "Elements checked: 470, Overflow: NONE. grid-cols-1 ditemukan (mobile base): YES; grid-cols-2 pada breakpoint tablet ditemukan: YES; grid-cols-3 pada breakpoint desktop ditemukan: YES; overflow-x-hidden pada body (anti overflow global): YES | preventRule: true",
-      "timestamp": "2026-12-17T08:10:07.340Z"
+      "details": "Elements checked: 475, Overflow: NONE. grid-cols-1 ditemukan (mobile base): YES; grid-cols-2 pada breakpoint tablet ditemukan: YES; grid-cols-3 pada breakpoint desktop ditemukan: YES; overflow-x-hidden pada body (anti overflow global): YES | preventRule: true",
+      "timestamp": "2026-12-17T10:30:18.767Z"
     },
     {
       "scenario": "UI/UX & Responsivitas Visual",
       "testName": "Viewport 1024px - No Overflow",
       "status": "PASS",
-      "details": "Elements checked: 470, Overflow: NONE. grid-cols-1 ditemukan (mobile base): YES; grid-cols-2 pada breakpoint tablet ditemukan: YES; grid-cols-3 pada breakpoint desktop ditemukan: YES; overflow-x-hidden pada body (anti overflow global): YES | preventRule: true",
-      "timestamp": "2026-12-17T08:10:07.416Z"
+      "details": "Elements checked: 475, Overflow: NONE. grid-cols-1 ditemukan (mobile base): YES; grid-cols-2 pada breakpoint tablet ditemukan: YES; grid-cols-3 pada breakpoint desktop ditemukan: YES; overflow-x-hidden pada body (anti overflow global): YES | preventRule: true",
+      "timestamp": "2026-12-17T10:30:18.835Z"
     },
     {
       "scenario": "UI/UX & Responsivitas Visual",
       "testName": "Viewport 1280px - No Overflow",
       "status": "PASS",
-      "details": "Elements checked: 470, Overflow: NONE. grid-cols-1 ditemukan (mobile base): YES; grid-cols-2 pada breakpoint tablet ditemukan: YES; grid-cols-3 pada breakpoint desktop ditemukan: YES; overflow-x-hidden pada body (anti overflow global): YES | preventRule: true",
-      "timestamp": "2026-12-17T08:10:07.483Z"
+      "details": "Elements checked: 475, Overflow: NONE. grid-cols-1 ditemukan (mobile base): YES; grid-cols-2 pada breakpoint tablet ditemukan: YES; grid-cols-3 pada breakpoint desktop ditemukan: YES; overflow-x-hidden pada body (anti overflow global): YES | preventRule: true",
+      "timestamp": "2026-12-17T10:30:18.901Z"
     },
     {
       "scenario": "UI/UX & Responsivitas Visual",
       "testName": "Viewport 1440px - No Overflow",
       "status": "PASS",
-      "details": "Elements checked: 470, Overflow: NONE. grid-cols-1 ditemukan (mobile base): YES; grid-cols-2 pada breakpoint tablet ditemukan: YES; grid-cols-3 pada breakpoint desktop ditemukan: YES; overflow-x-hidden pada body (anti overflow global): YES | preventRule: true",
-      "timestamp": "2026-12-17T08:10:07.546Z"
+      "details": "Elements checked: 475, Overflow: NONE. grid-cols-1 ditemukan (mobile base): YES; grid-cols-2 pada breakpoint tablet ditemukan: YES; grid-cols-3 pada breakpoint desktop ditemukan: YES; overflow-x-hidden pada body (anti overflow global): YES | preventRule: true",
+      "timestamp": "2026-12-17T10:30:18.949Z"
     },
     {
       "scenario": "UI/UX & Responsivitas Visual",
       "testName": "Tailwind Grid Adaptasi 1→2→3",
       "status": "PASS",
       "details": "grid-cols-1 ditemukan (mobile base): YES | grid-cols-2 pada breakpoint tablet ditemukan: YES | grid-cols-3 pada breakpoint desktop ditemukan: YES | overflow-x-hidden pada body (anti overflow global): YES | overflowPreventRule=true",
-      "timestamp": "2026-12-17T08:10:07.546Z"
+      "timestamp": "2026-12-17T10:30:18.949Z"
     },
     {
       "scenario": "UI/UX & Responsivitas Visual",
       "testName": "Hover Premium Statis - No translateY / No Shadow",
       "status": "PASS",
       "details": "hasTranslateY=false, hasShadowOnHover=false, programHoverBlockFound=true, dosenHoverBlockFound=true",
-      "timestamp": "2026-12-17T08:10:07.547Z"
+      "timestamp": "2026-12-17T10:30:18.949Z"
     },
     {
       "scenario": "UI/UX & Responsivitas Visual",
       "testName": "Simulasi Event Hover JSDOM - Transform Tidak Berubah",
       "status": "PASS",
       "details": "before=, after=",
-      "timestamp": "2026-12-17T08:10:07.645Z"
+      "timestamp": "2026-12-17T10:30:19.032Z"
     },
     {
       "scenario": "UI/UX & Responsivitas Visual",
       "testName": "CTA Active Transform scale-[0.98]",
       "status": "PASS",
       "details": "ctaClassFound=true, scaleRuleFound=true, occurrences=9",
-      "timestamp": "2026-12-17T08:10:07.646Z"
+      "timestamp": "2026-12-17T10:30:19.039Z"
     },
     {
       "scenario": "UI/UX & Responsivitas Visual",
       "testName": "Simulasi Active CTA - Tactile Response",
       "status": "PASS",
       "details": "CTA text=Kenali Lebih Dekat, activeRulePresent=true, activeBlocksSnippet=\n    background-color: #b85f00 !important;\n    border-color: #b85f00 !important;\n    color: #fff !important;\n \n    backg",
-      "timestamp": "2026-12-17T08:10:07.706Z"
+      "timestamp": "2026-12-17T10:30:19.097Z"
     },
     {
       "scenario": "Navigasi Riwayat - Proteksi Modal",
       "testName": "Navigasi direktori-dosen.html & Render Grid",
       "status": "PASS",
       "details": "Grid cards rendered: 15, count text: Menampilkan 15 dari 15 dosen",
-      "timestamp": "2026-12-17T08:10:09.184Z"
+      "timestamp": "2026-12-17T10:30:20.534Z"
     },
     {
       "scenario": "Navigasi Riwayat - Proteksi Modal",
       "testName": "Simulasi Klik Buka Modal Profil Detail",
       "status": "PASS",
       "details": "visible=true, aria-hidden=false, bodyOverflowHidden=true, openClass=true",
-      "timestamp": "2026-12-17T08:10:09.998Z"
+      "timestamp": "2026-12-17T10:30:21.303Z"
     },
     {
       "scenario": "Navigasi Riwayat - Proteksi Modal",
       "testName": "Verifikasi Focus Trap (fokus di dalam modal)",
       "status": "PASS",
       "details": "activeElement=BUTTON#dosen-modal-close, focusInsideModal=true, focusIsClose=true",
-      "timestamp": "2026-12-17T08:10:09.999Z"
+      "timestamp": "2026-12-17T10:30:21.303Z"
     },
     {
       "scenario": "Navigasi Riwayat - Proteksi Modal",
       "testName": "Verifikasi aria-hidden pada modal & background",
       "status": "PASS",
       "details": "modal aria-hidden=false, mainContent exists=true, logicFound=true",
-      "timestamp": "2026-12-17T08:10:09.999Z"
+      "timestamp": "2026-12-17T10:30:21.303Z"
     },
     {
       "scenario": "Navigasi Riwayat - Proteksi Modal",
       "testName": "A11y Modal - role=dialog, aria-modal=true, labelledby",
       "status": "PASS",
       "details": "roleDialog=true, ariaModal=true, labelledBy=true",
-      "timestamp": "2026-12-17T08:10:09.999Z"
+      "timestamp": "2026-12-17T10:30:21.304Z"
     },
     {
       "scenario": "Navigasi Riwayat - Proteksi Modal",
       "testName": "Simulasi PopState (Back Button) - Modal Menutup Tanpa Reload",
       "status": "PASS",
       "details": "historyPushed=true, closedAfterPop=true, reload=false, urlBefore=http://localhost/direktori-dosen.html, urlAfter=http://localhost/direktori-dosen.html",
-      "timestamp": "2026-12-17T08:10:10.505Z"
+      "timestamp": "2026-12-17T10:30:21.807Z"
     },
     {
       "scenario": "Navigasi Riwayat - Proteksi Modal",
       "testName": "Transisi Halus Modal (opacity .25s + scale)",
       "status": "PASS",
       "details": "smoothTransitionFound=true",
-      "timestamp": "2026-12-17T08:10:10.505Z"
+      "timestamp": "2026-12-17T10:30:21.808Z"
     },
     {
       "scenario": "Navigasi Riwayat - Proteksi Modal",
       "testName": "Static Check - history.pushState untuk Modal",
       "status": "PASS",
       "details": "pushStateFound=true",
-      "timestamp": "2026-12-17T08:10:10.505Z"
+      "timestamp": "2026-12-17T10:30:21.808Z"
     },
     {
       "scenario": "Navigasi Riwayat - Proteksi Modal",
       "testName": "Static Check - popstate listener untuk Back",
       "status": "PASS",
       "details": "popstateListener=true",
-      "timestamp": "2026-12-17T08:10:10.505Z"
+      "timestamp": "2026-12-17T10:30:21.808Z"
     },
     {
       "scenario": "Navigasi Riwayat - Proteksi Modal",
       "testName": "Static Check - history.back() menutup modal",
       "status": "PASS",
       "details": "backHandling=true",
-      "timestamp": "2026-12-17T08:10:10.506Z"
+      "timestamp": "2026-12-17T10:30:21.808Z"
     },
     {
       "scenario": "Statistika & Agregasi Data",
       "testName": "Statistik Otomatis - Total Entri Penelitian",
       "status": "PASS",
       "details": "entri=617, dosen=12, tahun=2003 – 2026",
-      "timestamp": "2026-12-17T08:10:11.876Z"
+      "timestamp": "2026-12-17T10:30:23.145Z"
     },
     {
       "scenario": "Statistika & Agregasi Data",
       "testName": "Render Awal Tabel Agregat",
       "status": "PASS",
       "details": "rows=60, countText=Menampilkan 60 dari 617 entri penelitian dari seluruh dosen FSTI.",
-      "timestamp": "2026-12-17T08:10:11.876Z"
+      "timestamp": "2026-12-17T10:30:23.146Z"
     },
     {
       "scenario": "Statistika & Agregasi Data",
       "testName": "In-Memory Filter Dropdown Dosen - Instant Filtering",
       "status": "PASS",
-      "details": "selected=Affi Nizar Suksmawati, S.Kom., M.Cs., before=60, after=14, countText=Menampilkan 14 dari 14 entri penelitian oleh Affi Nizar Suksmawati, S.Kom., M.Cs.., allContain=true",
-      "timestamp": "2026-12-17T08:10:12.338Z"
+      "details": "selected=Affi Nizar Suksmawati, S.Kom., M.Cs., before=60, after=14, countText=Menampilkan 14 dari 14 entri penelitian oleh Affi Nizar Suksmawati, S.Kom., M.Cs., allContain=true",
+      "timestamp": "2026-12-17T10:30:23.578Z"
     },
     {
       "scenario": "Statistika & Agregasi Data",
       "testName": "Sorting Default Tahun Terbaru → Terlama",
       "status": "PASS",
       "details": "first5=2026,2026,2026,2026,2026, isDesc=true",
-      "timestamp": "2026-12-17T08:10:13.104Z"
+      "timestamp": "2026-12-17T10:30:24.302Z"
     },
     {
       "scenario": "Statistika & Agregasi Data",
       "testName": "Sorting Toggle Tahun Terlama → Terbaru (asc)",
       "status": "PASS",
       "details": "first5=2003,2008,2010,2010,2010, isAsc=true",
-      "timestamp": "2026-12-17T08:10:13.689Z"
+      "timestamp": "2026-12-17T10:30:24.828Z"
     },
     {
       "scenario": "Statistika & Agregasi Data",
       "testName": "Sorting Validasi Presisi Terbaru→Terlama (desc)",
       "status": "PASS",
       "details": "first5=2026,2026,2026,2026,2026, isDesc=true",
-      "timestamp": "2026-12-17T08:10:14.273Z"
+      "timestamp": "2026-12-17T10:30:25.338Z"
     },
     {
       "scenario": "Statistika & Agregasi Data",
       "testName": "A11y aria-sort pada Header Tahun",
       "status": "PASS",
       "details": "aria-sort=descending",
-      "timestamp": "2026-12-17T08:10:14.274Z"
+      "timestamp": "2026-12-17T10:30:25.338Z"
     },
     {
       "scenario": "Statistika & Agregasi Data",
       "testName": "Klik Salin Sitasi - Toast Notification Muncul",
       "status": "PASS",
       "details": "toastExists=true, visible=true, text=Tersalin ke clipboard",
-      "timestamp": "2026-12-17T08:10:14.783Z"
+      "timestamp": "2026-12-17T10:30:25.848Z"
     },
     {
       "scenario": "Statistika & Agregasi Data",
       "testName": "Feedback Visual Salin - Icon Check & Class fsti-copy-ok",
       "status": "PASS",
       "details": "hasCheck=true, innerHTML=<i data-lucide=\"check\" class=\"w-4 h-4\"></i>",
-      "timestamp": "2026-12-17T08:10:14.784Z"
+      "timestamp": "2026-12-17T10:30:25.848Z"
     },
     {
       "scenario": "Statistika & Agregasi Data",
       "testName": "Static Check - In-Memory Filter Engine",
       "status": "PASS",
       "details": "filterLogic=true",
-      "timestamp": "2026-12-17T08:10:14.784Z"
+      "timestamp": "2026-12-17T10:30:25.848Z"
     },
     {
       "scenario": "Statistika & Agregasi Data",
       "testName": "Static Check - Sorting Algorithm Tahun",
       "status": "PASS",
       "details": "sorting=true",
-      "timestamp": "2026-12-17T08:10:14.784Z"
+      "timestamp": "2026-12-17T10:30:25.848Z"
     },
     {
       "scenario": "Statistika & Agregasi Data",
       "testName": "Static Check - Salin + Toast Feedback",
       "status": "PASS",
       "details": "copy=true",
-      "timestamp": "2026-12-17T08:10:14.784Z"
+      "timestamp": "2026-12-17T10:30:25.848Z"
     },
     {
       "scenario": "Statistika & Agregasi Data",
       "testName": "Static Check - Search Instant (input event)",
       "status": "PASS",
       "details": "instant=true",
-      "timestamp": "2026-12-17T08:10:14.784Z"
+      "timestamp": "2026-12-17T10:30:25.848Z"
     },
     {
       "scenario": "Mode Luring & AssetGuard",
       "testName": "Service Worker - CACHE_NAME Exists",
       "status": "PASS",
       "details": "found=true",
-      "timestamp": "2026-12-17T08:10:14.785Z"
+      "timestamp": "2026-12-17T10:30:25.850Z"
     },
     {
       "scenario": "Mode Luring & AssetGuard",
       "testName": "Service Worker - CORE_ASSETS Pre-cache List",
       "status": "PASS",
-      "details": "includes style.css=true, includes index.html=true, total 33 assets",
-      "timestamp": "2026-12-17T08:10:14.785Z"
+      "details": "includes style.css=true, includes index.html=true, total 34 assets",
+      "timestamp": "2026-12-17T10:30:25.850Z"
     },
     {
       "scenario": "Mode Luring & AssetGuard",
       "testName": "Service Worker - Install Event Pre-cache",
       "status": "PASS",
       "details": "install+addAll=true",
-      "timestamp": "2026-12-17T08:10:14.785Z"
+      "timestamp": "2026-12-17T10:30:25.850Z"
     },
     {
       "scenario": "Mode Luring & AssetGuard",
       "testName": "Service Worker - Activate Clean Old Cache",
       "status": "PASS",
       "details": "activate=true",
-      "timestamp": "2026-12-17T08:10:14.785Z"
+      "timestamp": "2026-12-17T10:30:25.850Z"
     },
     {
       "scenario": "Mode Luring & AssetGuard",
       "testName": "Service Worker - Fetch Cache-First Strategy",
       "status": "PASS",
       "details": "fetch=true, cacheFirst=true",
-      "timestamp": "2026-12-17T08:10:14.785Z"
+      "timestamp": "2026-12-17T10:30:25.850Z"
     },
     {
       "scenario": "Mode Luring & AssetGuard",
       "testName": "Service Worker - Offline Fallback HTML",
       "status": "PASS",
       "details": "fallback=true",
-      "timestamp": "2026-12-17T08:10:14.785Z"
+      "timestamp": "2026-12-17T10:30:25.850Z"
     },
     {
       "scenario": "Mode Luring & AssetGuard",
       "testName": "PWA Manifest - Valid & Themecolor",
       "status": "PASS",
       "details": "name=FSTI Universitas Widya Gama Malang, theme=#5B2A7E",
-      "timestamp": "2026-12-17T08:10:14.785Z"
+      "timestamp": "2026-12-17T10:30:25.850Z"
     },
     {
       "scenario": "Mode Luring & AssetGuard",
       "testName": "Simulasi Offline - CacheStorage Load index.html",
       "status": "PASS",
       "details": "cachedResponseExists=true, status=200",
-      "timestamp": "2026-12-17T08:10:14.841Z"
+      "timestamp": "2026-12-17T10:30:25.896Z"
     },
     {
       "scenario": "Mode Luring & AssetGuard",
       "testName": "Service Worker - Agent Dapat Di-Registrasi Saat Online",
       "status": "PASS",
       "details": "registerFn=true, online=false",
-      "timestamp": "2026-12-17T08:10:14.841Z"
+      "timestamp": "2026-12-17T10:30:25.896Z"
     },
     {
       "scenario": "Mode Luring & AssetGuard",
       "testName": "AssetGuard - Guard Loader Element Present",
       "status": "PASS",
       "details": "loader=true",
-      "timestamp": "2026-12-17T08:10:14.842Z"
+      "timestamp": "2026-12-17T10:30:25.896Z"
     },
     {
       "scenario": "Mode Luring & AssetGuard",
       "testName": "AssetGuard - Error Box \"Sistem Tidak Tersedia\"",
       "status": "PASS",
       "details": "errorBox=true",
-      "timestamp": "2026-12-17T08:10:14.842Z"
+      "timestamp": "2026-12-17T10:30:25.896Z"
     },
     {
       "scenario": "Mode Luring & AssetGuard",
       "testName": "AssetGuard - Script Imported",
       "status": "PASS",
       "details": "scriptTag=true",
-      "timestamp": "2026-12-17T08:10:14.842Z"
+      "timestamp": "2026-12-17T10:30:25.896Z"
     },
     {
       "scenario": "Mode Luring & AssetGuard",
       "testName": "AssetGuard - Fail-Closed Logic untuk CSS 404",
       "status": "PASS",
       "details": "logicFound=true",
-      "timestamp": "2026-12-17T08:10:14.842Z"
+      "timestamp": "2026-12-17T10:30:25.896Z"
     },
     {
       "scenario": "Mode Luring & AssetGuard",
       "testName": "AssetGuard - No Path Leak (Fail-Closed Secure)",
       "status": "PASS",
       "details": "pathLeak=false, genericMessage=true",
-      "timestamp": "2026-12-17T08:10:14.843Z"
+      "timestamp": "2026-12-17T10:30:25.896Z"
     },
     {
       "scenario": "Mode Luring & AssetGuard",
       "testName": "Simulasi Blokir style.css 404 - Fail-Closed Triggered",
       "status": "PASS",
       "details": "errorVisible=true, loaderHidden=true, guardOpacity=1, guardDisplay=flex",
-      "timestamp": "2026-12-17T08:10:16.107Z"
+      "timestamp": "2026-12-17T10:30:27.137Z"
     },
     {
       "scenario": "Mode Luring & AssetGuard",
       "testName": "Fail-Closed UI - Pesan \"Sistem Tidak Tersedia\"",
       "status": "PASS",
       "details": "text= Sistem Tidak Tersedia Mohon maaf",
-      "timestamp": "2026-12-17T08:10:16.108Z"
+      "timestamp": "2026-12-17T10:30:27.137Z"
     },
     {
       "scenario": "Mode Luring & AssetGuard",
       "testName": "Fail-Closed - Layar Terkunci (Lock Screen)",
       "status": "PASS",
       "details": "locked=true",
-      "timestamp": "2026-12-17T08:10:16.108Z"
+      "timestamp": "2026-12-17T10:30:27.137Z"
     },
     {
       "scenario": "Mode Luring & AssetGuard",
       "testName": "AssetGuard - Overlay High z-index & Transition",
       "status": "PASS",
       "details": "transition=true, z99999=true",
-      "timestamp": "2026-12-17T08:10:16.108Z"
+      "timestamp": "2026-12-17T10:30:27.137Z"
+    },
+    {
+      "scenario": "Dwibahasa (ID/EN)",
+      "testName": "5.1 Mesin i18n.js tersedia",
+      "status": "PASS",
+      "details": "window.FSTI_I18N=true, entri kamus=991",
+      "timestamp": "2026-12-17T10:30:27.218Z"
+    },
+    {
+      "scenario": "Dwibahasa (ID/EN)",
+      "testName": "5.2 Semua 13 halaman memuat i18n.js + sakelar ID/EN",
+      "status": "PASS",
+      "details": "13/13 halaman lengkap",
+      "timestamp": "2026-12-17T10:30:27.220Z"
+    },
+    {
+      "scenario": "Dwibahasa (ID/EN)",
+      "testName": "5.3 Default bahasa = Indonesia",
+      "status": "PASS",
+      "details": "lang=id, nav=\"Beranda | Tentang Kami | Profil Fakultas | — Sejarah\"",
+      "timestamp": "2026-12-17T10:30:27.296Z"
+    },
+    {
+      "scenario": "Dwibahasa (ID/EN)",
+      "testName": "5.4 setLang(en) — navigasi & judul halaman berganti",
+      "status": "PASS",
+      "details": "lang=en, title=\"FSTI UWG Malang - Faculty of Science and Information Technology\", nav=\"Home | About Us | Faculty Profile | — History\"",
+      "timestamp": "2026-12-17T10:30:27.338Z"
+    },
+    {
+      "scenario": "Dwibahasa (ID/EN)",
+      "testName": "5.5 Atribut (placeholder/aria-label/alt/caption) diterjemah",
+      "status": "PASS",
+      "details": "tidak ada sisa atribut berbahasa Indonesia",
+      "timestamp": "2026-12-17T10:30:27.345Z"
+    },
+    {
+      "scenario": "Dwibahasa (ID/EN)",
+      "testName": "5.5b Skip-link & mobile menu berbahasa Inggris",
+      "status": "PASS",
+      "details": "skip=\"Skip to main content\"",
+      "timestamp": "2026-12-17T10:30:27.346Z"
+    },
+    {
+      "scenario": "Dwibahasa (ID/EN)",
+      "testName": "5.6 setLang(id) — teks asli dipulihkan (round-trip)",
+      "status": "PASS",
+      "details": "lang=id, title=\"FSTI UWG Malang - Fakultas Sains dan Teknologi Informasi\"",
+      "timestamp": "2026-12-17T10:30:27.366Z"
+    },
+    {
+      "scenario": "Dwibahasa (ID/EN)",
+      "testName": "5.7 ?lang=en memaksa Inggris & tersimpan di localStorage",
+      "status": "PASS",
+      "details": "lang=en, localStorage=en",
+      "timestamp": "2026-12-17T10:30:27.426Z"
+    },
+    {
+      "scenario": "Dwibahasa (ID/EN)",
+      "testName": "5.7b Pilihan bahasa bertahan lintas halaman (reload)",
+      "status": "PASS",
+      "details": "pmb.html lang=en",
+      "timestamp": "2026-12-17T10:30:27.469Z"
+    },
+    {
+      "scenario": "Dwibahasa (ID/EN)",
+      "testName": "5.8 Service Worker mem-precache js/i18n.js",
+      "status": "PASS",
+      "details": "CORE_ASSETS memuat ./js/i18n.js",
+      "timestamp": "2026-12-17T10:30:27.469Z"
+    },
+    {
+      "scenario": "Dwibahasa (ID/EN)",
+      "testName": "5.8b Cakupan kamus memadai",
+      "status": "PASS",
+      "details": "entri kamus=991 (ambang >= 500)",
+      "timestamp": "2026-12-17T10:30:27.469Z"
+    },
+    {
+      "scenario": "Dwibahasa (ID/EN)",
+      "testName": "5.9 t() + MutationObserver menerjemah teks dinamis",
+      "status": "PASS",
+      "details": "t('Beranda')=\"Home\", t('Menampilkan 15 dari 15 dosen')=\"Showing 15 of 15 lecturers\", t('Lulus 2024')=\"Graduated 2024\", observer=true",
+      "timestamp": "2026-12-17T10:30:27.651Z"
+    },
+    {
+      "scenario": "Dwibahasa (ID/EN)",
+      "testName": "5.10 Skrip lama tetap aman tanpa FSTI_I18N (fallback literal)",
+      "status": "PASS",
+      "details": "util-tabel=true, karya-agregat=true, interpolasiFallback=true",
+      "timestamp": "2026-12-17T10:30:27.651Z"
     }
   ]
 }

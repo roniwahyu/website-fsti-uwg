@@ -104,5 +104,5 @@ website-fsti-uwg/
 
 ## Versi
 
-- Badge README: **Version 2026.31**
-- Service Worker cache version mengikuti rilis tersebut (cache `fsti-uwg-cache-v2026.31`)
+- Badge README: **Version 2026.32**
+- Service Worker cache version mengikuti rilis tersebut (cache `fsti-uwg-cache-v2026.32`)

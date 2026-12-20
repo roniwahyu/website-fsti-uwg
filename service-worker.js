@@ -1,8 +1,8 @@
 /**
  * FSTI UWG Malang - Progressive Web App (PWA) Service Worker
- * Cache-First & Network-Fallback Offline Cache Engine v2026.31
+ * Cache-First & Network-Fallback Offline Cache Engine v2026.32
  */
-const CACHE_NAME = 'fsti-uwg-cache-v2026.31';
+const CACHE_NAME = 'fsti-uwg-cache-v2026.32';
 
 const CORE_ASSETS = [
     './index.html',
@@ -23,6 +23,7 @@ const CORE_ASSETS = [
     './js/script.js',
     './js/lucide.min.js',
     './js/asset-guard.js',
+    './js/i18n.js',
     './js/alumni-data.js',
     './js/dosen-data.js',
     './js/kerjasama-data.js',

@@ -35,6 +35,7 @@
     </div>
 </div>
 <script src="js/asset-guard.js"></script>
+<script src="js/i18n.js"></script>
 
     <!-- Header / Navigation -->
     <header class="fixed top-0 left-0 w-full z-50 bg-white border-b border-gray-100 border-t-4 border-t-[#F18602]">
@@ -83,9 +84,15 @@
                 <a href="alumni.html" class="py-5 hover:text-[#F18602] transition-colors">Alumni</a>
                 <a href="pmb.html" class="py-5 hover:text-[#F18602] transition-colors">PMB</a>
             </div>
-            <button id="menu-btn" type="button" class="lg:hidden text-fsti-purple p-2 rounded-xl hover:bg-[#FFF9F2] hover:text-[#F18602] active:scale-[0.92] transition-all duration-200" aria-label="Buka menu" aria-expanded="false" aria-controls="mobile-menu">
-                <i data-lucide="menu" class="w-8 h-8"></i>
-            </button>
+            <div class="flex items-center gap-1.5 sm:gap-2">
+                <div id="lang-toggle" role="group" aria-label="Pilih bahasa">
+                    <button type="button" class="lang-opt is-active" data-lang-opt="id" aria-pressed="true" aria-label="Bahasa Indonesia" title="Bahasa Indonesia">ID</button>
+                    <button type="button" class="lang-opt" data-lang-opt="en" aria-pressed="false" aria-label="English" title="English">EN</button>
+                </div>
+                <button id="menu-btn" type="button" class="lg:hidden text-fsti-purple p-2 rounded-xl hover:bg-[#FFF9F2] hover:text-[#F18602] active:scale-[0.92] transition-all duration-200" aria-label="Buka menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <i data-lucide="menu" class="w-8 h-8"></i>
+                </button>
+            </div>
         </nav>
         <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-100 px-4 py-3 max-h-[80vh] overflow-y-auto">
             <a href="index.html" class="block py-3 px-2 font-medium text-fsti-purple hover:text-[#F18602]">Beranda</a>
@@ -274,13 +281,23 @@
             return '<article class=\"bg-white border border-gray-200 rounded-[28px] overflow-hidden flex flex-col sm:flex-row items-stretch\">' + fotoBlock(p) + '<div class=\"p-5 md:p-6 flex flex-col flex-1 min-w-0\">' + '<div class=\"flex flex-wrap gap-1.5 mb-2.5\">' + kategoriPill(p) + tingkatPill(p) + '</div>' + '<h3 class=\"text-sm md:text-base font-extrabold text-[#1A1026] leading-snug mb-2\">' + U.esc(p.nama) + '</h3>' + (p.keterangan ? '<p class=\"text-xs md:text-sm text-gray-600 leading-relaxed mb-3\">' + U.esc(p.keterangan) + '</p>' : '') + '<div class=\"mt-auto pt-3 border-t border-gray-100 space-y-1.5\">' + peraih + penyelenggara + sumber + '</div>' + '</div></article>';
         }
 
+        var T = function (str, vars) {
+            if (window.FSTI_I18N) return window.FSTI_I18N.t(str, vars);
+            if (!vars) return str;
+            return String(str).replace(/\{(\w+)\}/g, function (m, k) {
+                return Object.prototype.hasOwnProperty.call(vars, k) ? String(vars[k]) : m;
+            });
+        };
+
         function render() {
             var list = filtered();
             var html = '';
             list.forEach(function (p) { html += cardHtml(p); });
             els.grid.innerHTML = html;
             if (els.count) {
-                els.count.innerHTML = list.length === 0 ? 'Tidak ada entri yang cocok.' : 'Menampilkan <strong class=\"text-[#1A1026]\">' + list.length.toLocaleString('id-ID') + '</strong> prestasi.';
+                els.count.innerHTML = list.length === 0
+                    ? T('Tidak ada entri yang cocok.')
+                    : T('Menampilkan <strong>{n}</strong> prestasi.', { n: list.length.toLocaleString('id-ID') });
             }
             var isEmpty = list.length === 0;
             if (els.empty) els.empty.classList.toggle('hidden', !isEmpty);
@@ -291,6 +308,10 @@
         if (els.search) els.search.addEventListener('input', function () { state.q = this.value; render(); });
 
         render();
+
+        if (window.FSTI_I18N && typeof window.FSTI_I18N.on === 'function') {
+            window.FSTI_I18N.on(function () { render(); });
+        }
     })();
     </script>
 

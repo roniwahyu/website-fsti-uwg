@@ -4,11 +4,11 @@
 ### Fakultas Sains dan Teknologi Informasi — Universitas Widya Gama Malang
 
 [![Build Status](https://img.shields.io/badge/Build-Passed-success?style=for-the-badge&logo=github)](https://github.com)
-[![Version](https://img.shields.io/badge/Version-2026.31-orange?style=for-the-badge)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/Version-2026.32-orange?style=for-the-badge)](CHANGELOG.md)
 [![Accessibility](https://img.shields.io/badge/Accessibility-WCAG%202.1%20AA%2FAAA-blue?style=for-the-badge)](CHANGELOG.md)
 [![Architecture](https://img.shields.io/badge/Architecture-Static%20PWA%20%7C%20Offline--Ready-purple?style=for-the-badge)](service-worker.js)
 [![PageSpeed](https://img.shields.io/badge/PageSpeed-100%2F100%20Zero%20CLS-00C853?style=for-the-badge)](CHANGELOG.md)
-[![E2E QA](https://img.shields.io/badge/E2E%20QA-52%2F52%20PASS%20(100%25)-00C853?style=for-the-badge)](e2e/LAPORAN-E2E-QA-FSTI-UWG.md)
+[![E2E QA](https://img.shields.io/badge/E2E%20QA-65%2F65%20PASS%20(100%25)-00C853?style=for-the-badge)](e2e/LAPORAN-E2E-QA-FSTI-UWG.md)
 [![Assets](https://img.shields.io/badge/Assets-100%25%20Self--Hosted%20Lokal-00C853?style=for-the-badge)](assets/)
 [![License](https://img.shields.io/badge/License-Proprietary%20FSTI%20UWG-1A1026?style=for-the-badge)](README.md)
 
@@ -58,11 +58,12 @@ Website ini menyajikan informasi lengkap mengenai:
 ### 1. 100% Self-Hosted & Aset Lokal Mandiri (*Zero External Dependencies*)
 - **Tipografi Lokal (`assets/fonts/`)**: Menggunakan font super ringan `.woff2` (*Inter* dan *Plus Jakarta Sans*) dengan `font-display: swap` yang dimuat secara lokal lewat `@font-face`. Tidak membutuhkan koneksi CDN Google Fonts, menghasilkan waktu muat *First Contentful Paint* di bawah 0.5 detik.
 - **Pustaka Ikon Lokal (`js/lucide.min.js`)**: Seluruh 55+ ikon antarmuka ditenagai oleh mesin ikon lokal Lucide (`data-lucide="..."`) yang dikombinasikan dengan *Inline SVG* murni (khusus ikon merek seperti TikTok), membuat web bekerja 100% *offline-ready*.
+- **Dwibahasa Indonesia–Inggris (`js/i18n.js`)**: Seluruh 13 halaman memiliki sakelar bahasa **ID / EN** di header (`#lang-toggle`) yang menerjemahkan teks antarmuka secara *runtime* lewat kamus ±989 entri + pola teks dinamis (navigasi, footer, judul/meta, modal, tabel, tombol, *toast*, *placeholder*, `alt`, `aria-label`). Bahasa default Indonesia; pilihan tersimpan di `localStorage` (`fsti-lang`) dan dapat dipaksa lewat `?lang=en`. Teks yang dirender ulang oleh JavaScript ikut berganti berkat `MutationObserver` + API `window.FSTI_I18N` (`t`, `apply`, `setLang`, `getLang`, `on`). Istilah produk/nama diri (nama dosen/alumni, NIDN, nomor SK, nama program studi, mitra, judul karya ilmiah) sengaja tidak diterjemahkan.
 - **Next-Gen Imagery (`assets/images/`)**: Tersedia 67 aset visual lokal (foto dosen, alumni, fasilitas, kegiatan, identitas, dan logo mitra); aset foto/logo utama menggunakan format `.webp` yang ringan dan beresolusi tinggi.
 
 ### 2. Sistem Preloader Cerdas & Keamanan Aset (*AssetGuard / Fail-Closed Guard*)
 - **Sensor Validasi Real-Time (`js/asset-guard.js`)**: Setiap kali halaman dibuka, sistem memverifikasi integritas `style.css`, `lucide.min.js`, `script.js`, data global JS (`alumniData` / `dosenData`, serta `FSTI_KERJASAMA` / `FSTI_PRESTASI` pada halaman Kerjasama & Prestasi), dan gambar utama (Logo).
-- **Progressive Web App (`service-worker.js` & `manifest.json`)**: Dilengkapi mesin *Cache-First Service Worker v2026.31* yang menyimpan seluruh berkas HTML, CSS (termasuk `tailwind.css` hasil build lokal), JS, font, dan gambar WebP ke dalam *Cache Storage* peramban. Website dapat di-install sebagai aplikasi desktop/mobile dan bekerja 100% offline di dalam mode pesawat.
+- **Progressive Web App (`service-worker.js` & `manifest.json`)**: Dilengkapi mesin *Cache-First Service Worker v2026.32* yang menyimpan seluruh berkas HTML, CSS (termasuk `tailwind.css` hasil build lokal), JS, font, dan gambar WebP ke dalam *Cache Storage* peramban. Website dapat di-install sebagai aplikasi desktop/mobile dan bekerja 100% offline di dalam mode pesawat.
 - **Zero Layout Shift & Native Lazy Loading**: Seluruh gambar dipasangi atribut `width`, `height`, `loading="lazy"`, dan `decoding="async"`, menjamin stabilitas tata letak (CLS = 0.00) dan skor performa 100/100 di Google PageSpeed Insights.
 - **Mekanisme *Fail-Closed* Elegan**: Jika seluruh aset terverifikasi utuh, layar penahan memudar halus (`opacity: 0`). Jika ada satu saja aset yang rusak/hilang (`404 Not Found`), sistem langsung mengunci layar dengan pesan error putih bersih bergaya FSTI (**"Sistem Tidak Tersedia"**) tanpa membocorkan struktur path server atau keterangan teknis.
 
@@ -119,7 +120,7 @@ website-fsti-uwg/
 ├── penelitian.html, pengabdian.html          # Tabel agregat karya dosen (Penelitian / Pengabdian)
 ├── kerjasama.html, prestasi.html             # Grid kartu mitra kerjasama Fakultas & daftar prestasi
 ├── manifest.json                             # Manifes PWA (nama aplikasi, ikon, theme color)
-├── service-worker.js                         # Mesin Cache-First PWA (cache v2026.31)
+├── service-worker.js                         # Mesin Cache-First PWA (cache v2026.32)
 ├── package.json, tailwind.config.js          # Toolchain build Tailwind lokal (npm run build:css)
 ├── README.md                                 # Dokumentasi & panduan arsitektur project
 ├── CHANGELOG.md                              # Log resmi riwayat pembaruan & revisi kode
@@ -139,16 +140,17 @@ website-fsti-uwg/
 │   ├── dosen-data.js                         # Pangkalan data 15 dosen & 725 karya (window.FSTI_DOSEN)
 │   ├── kerjasama-data.js                     # Pangkalan data 15 mitra kerjasama (window.FSTI_KERJASAMA)
 │   ├── prestasi-data.js                      # Pangkalan data prestasi fakultas (window.FSTI_PRESTASI)
+│   ├── i18n.js                               # Mesin dwibahasa ID/EN (kamus ±989 entri + sakelar bahasa)
 │   ├── util-tabel.js                         # Util tabel agregat: esc, toast, & salin-clipboard
 │   └── karya-agregat.js                      # Mesin tabel agregat karya (dipakai Penelitian & Pengabdian)
 ├── data/
 │   ├── biodata-dosen.csv                     # Arsip CSV biodata dosen
 │   ├── alumni.csv                            # Arsip CSV data alumni
 │   └── Karya-Ilmiah-dosen-FSTI-clean.csv     # Arsip CSV publikasi ilmiah dosen
-├── e2e/                                      # Laporan & skenario pengujian E2E QA (52 kasus, 100% lulus)
-│   ├── LAPORAN-E2E-QA-FSTI-UWG.md            # Laporan lengkap pengujian E2E 4 skenario
+├── e2e/                                      # Laporan & skenario pengujian E2E QA (65 kasus, 100% lulus)
+│   ├── LAPORAN-E2E-QA-FSTI-UWG.md            # Laporan lengkap pengujian E2E 5 skenario
 │   ├── runner.js, utils.js                   # Runner pengujian berbasis JSDOM
-│   └── scenario-1..4-*.js                    # Skenario UI/UX, navigasi modal, statistik, offline
+│   └── scenario-1..5-*.js                    # Skenario UI/UX, navigasi modal, statistik, offline, dwibahasa
 ├── referensi-data/                           # Dokumentasi referensi konten website (12 berkas .md)
 └── assets/
     ├── fonts/
@@ -343,11 +345,12 @@ npm run build:css    # membangun ulang css/tailwind.css (minified)
 ## 🧪 Pengujian Kualitas (E2E QA) & Referensi Data
 
 ### Folder `e2e/` — Laporan & Skenario Pengujian End-to-End
-Repositori menyertakan rangkaian pengujian E2E otomatis berbasis **JSDOM + analisis kode statis** dengan hasil terakhir **52 kasus uji, 100% lulus (52 PASS / 0 FAIL / 0 WARN)**, mencakup 4 skenario kritis:
+Repositori menyertakan rangkaian pengujian E2E otomatis berbasis **JSDOM + analisis kode statis** dengan hasil terakhir **65 kasus uji, 100% lulus (65 PASS / 0 FAIL / 0 WARN)**, mencakup 5 skenario kritis:
 1. **UI/UX & Responsivitas Visual** — validasi grid adaptif dan anti-overflow pada 6 viewport (320px–1440px).
 2. **Navigasi Riwayat (Proteksi Modal)** — verifikasi `history.pushState` / `popstate` untuk modal Dosen & Alumni.
 3. **Statistika & Agregasi Data** — konsistensi jumlah data (dosen, alumni, mitra, prestasi, karya) di seluruh halaman.
 4. **Mode Luring & AssetGuard** — integritas Service Worker PWA dan mekanisme *fail-closed*.
+5. **Dwibahasa (ID/EN)** — ketersediaan `js/i18n.js`, sakelar bahasa di 13 halaman, penerjemahan navigasi/judul/atribut, persistensi `localStorage` & `?lang=en`, serta *round-trip* ID → EN → ID.
 
 Laporan lengkap tersedia di [`e2e/LAPORAN-E2E-QA-FSTI-UWG.md`](e2e/LAPORAN-E2E-QA-FSTI-UWG.md) beserta metrik CSV dan hasil JSON.
 
